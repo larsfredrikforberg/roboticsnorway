@@ -25,6 +25,7 @@ test("public members are the founding organisations that were present", () => {
     "Laksiya Balasubramaniam",
     "Lierdalen AS",
     "Lito",
+    "LOOK",
     "Marselia Robotics",
     "Mechatronics Innovation Lab",
     "Necia",
@@ -178,6 +179,7 @@ test("public organisation cards expose only generic company contacts, never a pe
     "sigrid.schaanning@cognite.com",
     "bjorn@revenueconnect.no",
     "trym@lierdalen.no",
+    "cla@kpb.no",
   ].map((email) => email.toLowerCase());
 
   for (const member of publicMembers()) {

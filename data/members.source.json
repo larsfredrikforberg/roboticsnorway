@@ -1145,6 +1145,28 @@
       "membership_status": "joined_by_email",
       "notes": "Lars-Fredrik asked to add Lierdalen as a member on 30 Nov 2026, after email the same day from Trym, business developer at Lierdalen AS, to sales@kineticblocks.com. Official name Lierdalen AS, org.nr. 931 275 739, business address Brandtenborggata 7, 3012 Drammen (Brønnøysund; address updated 28 Nov 2025). Registered NACE is 73.110 advertising agency; the public product is Karakterløftet, which karakterloftet.no/om says is owned by Lierdalen AS. lierdalen.no has no working website (SSL mismatch / 404 on 30 Nov 2026). No Lierdalen company logo was found on the domain or in the email; the Karakterløftet icon was not used, to avoid listing the product brand as the company logo. Personal email and phone from the correspondence are withheld from the public page. The 30 Nov email about collecting egocentric data from homes in Norway was treated as internal context only and not used in the public description.",
       "company_name": "Lierdalen AS"
+    },
+    {
+      "website": "https://www.norwegianspacecluster.no/look",
+      "website_certainty": "verified",
+      "short_description": "LOOK (Lunar rObOt Konkurranse) is a Norwegian robot and technology competition that uses the Moon as a setting for practical work on robotics, autonomy and space technology. After a first final in Kongsberg in 2026, the second final will be held at Innovasjonsparken in Stavanger on 22 June 2027. Team registration is open until 1 April 2027.",
+      "description_source": "Email from Charlotte Lahnborg Alme, 30 Nov 2026, the attached LOOK 2027 press release (Nov 2026), and norwegianspacecluster.no/look (checked 30 Nov 2026).",
+      "description_certainty": "verified",
+      "contact_person": "Charlotte Lahnborg Alme",
+      "contact_email": "cla@kpb.no",
+      "contact_certainty": "verified",
+      "public_contact_email": null,
+      "public_contact_url": null,
+      "additional_contacts": [],
+      "logo_url": "/members/look-logo.png",
+      "logo_certainty": "verified",
+      "on_inception_list": false,
+      "on_calendar_guest_list": false,
+      "rsvp": null,
+      "introduced_at_meeting": false,
+      "membership_status": "joined_by_email",
+      "notes": "Charlotte Lahnborg Alme of KPB, project manager for LOOK / Norwegian Space Cluster, asked by email on 30 Nov 2026 whether Robotics Norway could inform the network about LOOK and whether LOOK could become a member. Lars-Fredrik confirmed both the same day. LOOK is a national competition project, not a registered company in Brønnøysund. The public map pin is Stavanger, the venue of the 2027 final at Innovasjonsparken; the first final was in Kongsberg on 9 June 2026. The project manager sits at KPB in Bodø/Salten. Logo is the official circular mark from norwegianspacecluster.no/look, saved locally. Personal email and phone withheld from the public page.",
+      "company_name": "LOOK"
     }
   ],
   "declined_according_to_invitation": [

@@ -51,7 +51,7 @@ test("every public organisation has a city on the map, and individuals do not", 
     clusters.some((cluster) => cluster.label.includes("Burfjord") && cluster.members.some((member) => member.companyName === "Jona Engineering AS")),
   );
   assert.equal(mainland.length, organisations.length - abroad.length);
-  assert.equal(mainland.length, 36);
+  assert.equal(mainland.length, 37);
   const tekview = mapped.find((member) => member.companyName === "TekView Electronics");
   assert.equal(tekview?.city, "Oslo");
   assert.equal(tekview?.lat, 59.9139);
@@ -77,5 +77,14 @@ test("every public organisation has a city on the map, and individuals do not", 
   assert.equal(
     names.has("Bjørn Lier"),
     false,
+  );
+  const look = mapped.find((member) => member.companyName === "LOOK");
+  assert.equal(look?.city, "Stavanger");
+  assert.equal(look?.lat, 58.97);
+  assert.equal(look?.lng, 5.7331);
+  assert.equal(look ? isOnMembersMap(look) : false, true);
+  assert.ok(mainland.some((member) => member.companyName === "LOOK"));
+  assert.ok(
+    clusters.some((cluster) => cluster.label.includes("Stavanger") && cluster.members.some((member) => member.companyName === "LOOK")),
   );
 });

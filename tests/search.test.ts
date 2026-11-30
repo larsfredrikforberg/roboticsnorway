@@ -85,11 +85,18 @@ test("search finds the founding news article", () => {
   assert.equal(groupHits([news])[0]?.group, "News");
 });
 
-test("TekView Electronics is newest, then Veien til fysisk KI, Ilya Orlov and five lessons, then Lito and Sonair, then Demo Day, Odense, Endwell and Norway at Slush, and the steering group article has no photos", () => {
+test("LOOK 2027 is newest, then TekView Electronics, Veien til fysisk KI, Ilya Orlov and five lessons, then Lito and Sonair, then Demo Day, Odense, Endwell and Norway at Slush, and the steering group article has no photos", () => {
   const newest = articlesByDate()[0];
-  assert.equal(newest?.slug, "tekview-electronics-tiny-motor-drivers");
+  assert.equal(newest?.slug, "look-2027");
   assert.equal(newest?.date, "2026-11-30");
   assert.ok(newest?.hero);
+  const sameDay30 = articlesByDate().filter((article) => article.date === "2026-11-30");
+  assert.deepEqual(
+    sameDay30.map((article) => article.slug),
+    ["look-2027", "tekview-electronics-tiny-motor-drivers"],
+  );
+  const veien = articlesByDate().find((article) => article.slug === "veien-til-fysisk-ki");
+  assert.equal(veien?.date, "2026-11-28");
   const sameDay26 = articlesByDate().filter((article) => article.date === "2026-11-26");
   assert.deepEqual(
     sameDay26.map((article) => article.slug),
@@ -139,6 +146,8 @@ test("the public member search corpus has no personal contacts and no Innovation
     "tekviewelectronics@outlook.com",
     "sigrid.schaanning@cognite.com",
     "bjorn@revenueconnect.no",
+    "trym@lierdalen.no",
+    "cla@kpb.no",
   ]) {
     assert.equal(blob.toLowerCase().includes(email.toLowerCase()), false, email);
   }

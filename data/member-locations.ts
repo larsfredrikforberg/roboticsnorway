@@ -99,4 +99,12 @@ export const memberLocations: MemberLocation[] = [
     lng: 10.2045,
     certainty: "high",
   },
+  {
+    companyName: "LOOK",
+    city: "Stavanger",
+    lat: 58.97,
+    lng: 5.7331,
+    certainty: "high",
+    note: "2027 final at Innovasjonsparken, Stavanger. The first final was in Kongsberg in 2026.",
+  },
 ];

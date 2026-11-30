@@ -81,6 +81,77 @@ const photoCredit = "Photos: Jonas Kloster";
 
 export const articles: NewsArticle[] = [
   {
+    slug: "look-2027",
+    title: "LOOK 2027 challenges Norway's robot developers in the race to the Moon",
+    date: "2026-11-30",
+    order: 2,
+    tags: ["Events"],
+    place: "Innovasjonsparken, Stavanger",
+    excerpt:
+      "After its first final in Kongsberg in June 2026, LOOK – Lunar rObOt Konkurranse – returns on 22 June 2027 at Innovasjonsparken in Stavanger. The Norwegian robot competition wants ten teams for two exercises, and hopes to include at least one humanoid. Team registration is open until 1 April 2027.",
+    hero: photo(
+      "/news/look-2026-final.jpg",
+      1047,
+      665,
+      "Teams and their robots at the first LOOK final in Kongsberg on 9 June 2026.",
+    ),
+    photoCredit: "Image: LOOK / Norwegian Space Cluster",
+    blocks: [
+      {
+        type: "paragraph",
+        runs: [
+          { text: "LOOK – Lunar rObOt Konkurranse – is a Norwegian robot and technology competition that uses spaceflight and lunar exploration as a setting for practical work on robotics, autonomy and space technology. After a first final in Kongsberg in June 2026, the organisers have announced a second final on 22 June 2027, at Innovasjonsparken in Stavanger. The competition is planned as an annual event over three years." },
+        ],
+      },
+      {
+        type: "paragraph",
+        runs: [
+          { text: "The main goal, as " },
+          { text: "LOOK describes it", href: "https://www.norwegianspacecluster.no/look" },
+          { text: ", is to build robots that can map the lunar surface and its resources, and to strengthen Norwegian competence in robotics, artificial intelligence and space technology. Participants test their solutions in practical challenges with relevance both for the Moon and for use on Earth." },
+        ],
+      },
+      heading("The first final, in Kongsberg"),
+      paragraph(
+        "The first LOOK final was held in Kongsberg on 9 June 2026. Seven teams took part, representing NMBU, OsloMet, the University of South-Eastern Norway (USN), NTNU and UiT in Narvik, as well as the team Cheese from Dyson Swarm Holding.",
+      ),
+      heading("LOOK 2027 in Stavanger"),
+      paragraph(
+        "The 2027 final will be held on Tuesday 22 June at Innovasjonsparken in Stavanger. On 21 June the organisers plan an evening-before gathering with mingling and professional content. A more detailed programme will follow. Participation is free, and the deadline for team registration is 1 April 2027.",
+      ),
+      {
+        type: "paragraph",
+        runs: [
+          { text: "The competition has two main exercises, set out in the " },
+          { text: "2027 task description", href: "https://www.norwegianspacecluster.no/oppgavebeskrivelse-1" },
+          { text: ". In Lunar Lab, robots must autonomously map a simulated lunar environment and produce the best possible 3D map; identifying objects such as pieces of metal is a bonus task. In Lunar Race Track, robots must autonomously navigate an approximately 10-metre course. The organisers' ambition is to bring together ten teams. All of the robots should be able to drive autonomously and be more robust than those in 2026, and LOOK would also like to see at least one humanoid robot take part." },
+        ],
+      },
+      paragraph(
+        "Teams will get closer technical follow-up through coaching and practical advice, with mentors from Norstec. LOOK also wants to involve lunar transport companies such as ispace and Astrolab, with a view to transport specifications, participation at the final and technical talks. Other dates in the programme of activities include robot content at the Norstec summit on 11 March 2027, and a goal of a larger Norwegian LOOK delegation to the ISRU conference in Luxembourg in May 2027.",
+      ),
+      paragraph(
+        '"LOOK shall make the Moon a concrete arena for learning, technology development and collaboration, while we also build solutions of value on Earth," the organisers write in their press release for LOOK 2027.',
+      ),
+      heading("Partners and registration"),
+      paragraph(
+        "The partners behind LOOK, as listed in the November 2026 press release, are Norwegian Space Cluster, Tekna, Norstec, Spaceport Norway, Solsys Mining, Validé and the City of Stavanger.",
+      ),
+      {
+        type: "paragraph",
+        runs: [
+          { text: "LOOK has also joined Robotics Norway as a member. Team registration is open on the " },
+          { text: "LOOK website", href: "https://www.norwegianspacecluster.no/look" },
+          { text: " and through the " },
+          { text: "registration form", href: "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=fWNQPzb94U6GAqg2EkVBYwcnE7fWMyxAkSSak71y-k5UNFRUWE45SVFQSFVOWFZWMTI3TUtKTkVVMy4u" },
+          { text: ". The full " },
+          { text: "task description for 2027", href: "https://www.norwegianspacecluster.no/oppgavebeskrivelse-1" },
+          { text: " is also on the site." },
+        ],
+      },
+    ],
+  },
+  {
     slug: "tekview-electronics-tiny-motor-drivers",
     title: "TekView Electronics: tiny motor drivers for robots and smart furniture",
     date: "2026-11-30",
