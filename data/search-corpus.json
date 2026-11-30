@@ -493,6 +493,15 @@
       "text": "bluZenit. End-to-end asset integrity partner for the oil and gas, petrochemical and industrial sectors. Combines connected sensing, smart robotics, engineering expertise and data intelligence to detect hidden risks such as corrosion under insulation before they become failures. Rooted in North Sea engineering and formerly part of KAEFER. Based in Tananger near Stavanger. Its robotics work includes monkeyBot 2.0, a bio-inspired pipe-climbing inspection robot.. Tananger. hello@bluzenit.com. https://bluzenit.com"
     },
     {
+      "id": "member-casper-robotics",
+      "group": "Members",
+      "title": "Casper Robotics",
+      "meta": "Stavanger",
+      "href": "/members#casper-robotics",
+      "location": "Stavanger",
+      "text": "Casper Robotics. Casper Robotics is building a new kind of warehouse robot that moves and stores pallets. A small team in Stavanger with deep roots in warehouse automation, it is working with partners on its first product.. Stavanger. https://casperrobotics.com"
+    },
+    {
       "id": "member-dotspot",
       "group": "Members",
       "title": "Dotspot",
@@ -787,7 +796,7 @@
       "meta": "Oslo",
       "href": "/members#tekview-electronics",
       "location": "Oslo",
-      "text": "TekView Electronics. TekView Electronics develops circuit boards, embedded electronics and power management for companies that need reliable hardware, from first sketch to a production-ready prototype. Based in Oslo, it works with companies and startups in energy, IoT and electric-vehicle technology.. Oslo. https://tekview.no"
+      "text": "TekView Electronics. TekView Electronics is an Oslo-based electronics design company working on PCB design, embedded systems and power electronics for companies and startups in energy, IoT and electric-vehicle technology. It is developing the TekView Micro Driver MD1, a compact IoT smart motor driver for DC motors and linear actuators, built for small robots and automation pilots. As a hardware and embedded partner in the network, TekView offers help with motor control, embedded software and PCB design.. Oslo. https://tekview.no"
     },
     {
       "id": "member-wybe-robotics",

@@ -11,6 +11,7 @@ test("public members are the founding organisations that were present", () => {
     "Autonomous Retail Norway AS",
     "Bjørn Lier",
     "bluZenit",
+    "Casper Robotics",
     "Dotspot",
     "Endwell",
     "Framdrift Innovasjon AS",
@@ -96,7 +97,7 @@ test("published websites and unconfirmed logos", () => {
   assert.equal(byName["TekView Electronics"].slug, "tekview-electronics");
   assert.equal(byName["TekView Electronics"].contactEmail, null);
   assert.equal(byName["TekView Electronics"].contactPerson, null);
-  assert.match(byName["TekView Electronics"].description, /circuit boards, embedded electronics and power management/);
+  assert.match(byName["TekView Electronics"].description, /PCB design, embedded systems and power electronics/);
   assert.equal(byName["Kinetic Blocks AS"].contactEmail, "sales@kineticblocks.com");
   assert.equal(byName["Laksiya Balasubramaniam"].membershipType, "individual");
   assert.equal(byName["Kristoffer Gjerde"].membershipType, "individual");
