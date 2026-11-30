@@ -187,6 +187,15 @@
       "text": "Trust between members. Market information shared in the network stays confidential, and every member runs its own business freely."
     },
     {
+      "id": "news-tekview-electronics-tiny-motor-drivers",
+      "group": "News",
+      "title": "TekView Electronics: tiny motor drivers for robots and smart furniture",
+      "meta": "30 November 2026",
+      "href": "/news/tekview-electronics-tiny-motor-drivers",
+      "location": "",
+      "text": "TekView Electronics, an Oslo-based member working on PCB design, embedded systems and power electronics, has developed the TekView Micro Driver MD1, a compact smart motor driver for DC motors and linear actuators. The board is in testing, and the company is looking for pilot partners.\n\nNetwork\n\nAnas Aldabbagh, founder of TekView Electronics, and the TekView Micro Driver MD1 (3D render) – a 20 × 22.4 mm smart motor driver for DC motors and linear actuators that stacks on a Seeed Studio XIAO module.\n\nImage: TekView Electronics\n\nTekView Electronics is an Oslo-based electronics design company working with PCB design, embedded systems and power electronics. Founder Anas Aldabbagh is an electronics engineer with two master's degrees from Norway and industry experience from Wärtsilä and a Norwegian engineering consultancy, including motor-control boards, EV charging electronics and Bluetooth products built on Nordic Semiconductor chips.\n\nTekView's newest product is the TekView Micro Driver MD1, a compact smart driver for DC motors and linear actuators, measuring 20 × 22.4 mm. It stacks directly on a Seeed Studio XIAO module (ESP32-C6, ESP32-S3 or nRF52840), so a robot or a piece of motorised equipment gets motor control and wireless connectivity on one small board.\n\nThe board is rated at 3 A continuous and 4 A short-term, at up to 36 V, with a built-in 5 V supply for the microcontroller, current sensing and fault diagnostics, and fuse and TVS surge protection. It can be controlled over Wi-Fi, Bluetooth LE or Matter, and has a hard-wired manual button input as a safety backup. The firmware is open: integrators write the code for their own application.\n\nMD1 is small enough to fit inside a robot arm, a small mobile robot or actuator-driven furniture, and is made for teams that want to skip months of driver design. The board is currently in testing.\n\nTekView is now looking for five pilot partners. Pilot partners get evaluation boards, free customisation of the board for their application, and a locked-in discount on later production volumes.\n\nTekView also takes design work for other robotics companies: motor control, embedded firmware, power electronics and PCB layout, from idea to tested prototype. Members who need help with motor control, embedded software or PCB design can find TekView on the members page. More at tekview.no."
+    },
+    {
       "id": "news-veien-til-fysisk-ki",
       "group": "News",
       "title": "Veien til fysisk KI: Norwegian Robotics Cluster event on physical AI",

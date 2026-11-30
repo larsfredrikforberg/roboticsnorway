@@ -81,6 +81,60 @@ const photoCredit = "Photos: Jonas Kloster";
 
 export const articles: NewsArticle[] = [
   {
+    slug: "tekview-electronics-tiny-motor-drivers",
+    title: "TekView Electronics: tiny motor drivers for robots and smart furniture",
+    date: "2026-11-30",
+    order: 1,
+    tags: ["Network"],
+    place: "Oslo",
+    excerpt:
+      "TekView Electronics, an Oslo-based member working on PCB design, embedded systems and power electronics, has developed the TekView Micro Driver MD1, a compact smart motor driver for DC motors and linear actuators. The board is in testing, and the company is looking for pilot partners.",
+    hero: photo(
+      "/news/tekview-electronics-tiny-motor-drivers.jpg",
+      1920,
+      1080,
+      "Anas Aldabbagh, founder of TekView Electronics, and the TekView Micro Driver MD1 (3D render) – a 20 × 22.4 mm smart motor driver for DC motors and linear actuators that stacks on a Seeed Studio XIAO module.",
+    ),
+    logo: photo("/members/tekview-logo.png", 691, 360, "TekView Electronics logo"),
+    photoCredit: "Image: TekView Electronics",
+    blocks: [
+      {
+        type: "paragraph",
+        runs: [
+          { text: "TekView Electronics", href: "/members#tekview-electronics" },
+          { text: " is an Oslo-based electronics design company working with PCB design, embedded systems and power electronics. Founder Anas Aldabbagh is an electronics engineer with two master's degrees from Norway and industry experience from Wärtsilä and a Norwegian engineering consultancy, including motor-control boards, EV charging electronics and Bluetooth products built on Nordic Semiconductor chips." },
+        ],
+      },
+      {
+        type: "paragraph",
+        runs: [
+          { text: "TekView's newest product is the " },
+          { text: "TekView Micro Driver MD1", href: "https://tekview.no/md1.html" },
+          { text: ", a compact smart driver for DC motors and linear actuators, measuring 20 × 22.4 mm. It stacks directly on a Seeed Studio XIAO module (ESP32-C6, ESP32-S3 or nRF52840), so a robot or a piece of motorised equipment gets motor control and wireless connectivity on one small board." },
+        ],
+      },
+      paragraph(
+        "The board is rated at 3 A continuous and 4 A short-term, at up to 36 V, with a built-in 5 V supply for the microcontroller, current sensing and fault diagnostics, and fuse and TVS surge protection. It can be controlled over Wi-Fi, Bluetooth LE or Matter, and has a hard-wired manual button input as a safety backup. The firmware is open: integrators write the code for their own application.",
+      ),
+      paragraph(
+        "MD1 is small enough to fit inside a robot arm, a small mobile robot or actuator-driven furniture, and is made for teams that want to skip months of driver design. The board is currently in testing.",
+      ),
+      paragraph(
+        "TekView is now looking for five pilot partners. Pilot partners get evaluation boards, free customisation of the board for their application, and a locked-in discount on later production volumes.",
+      ),
+      {
+        type: "paragraph",
+        runs: [
+          { text: "TekView also takes design work for other robotics companies: motor control, embedded firmware, power electronics and PCB layout, from idea to tested prototype. Members who need help with motor control, embedded software or PCB design can find TekView on the " },
+          { text: "members page", href: "/members#tekview-electronics" },
+          { text: ". More at " },
+          { text: "tekview.no", href: "https://tekview.no" },
+          { text: "." },
+        ],
+      },
+    ],
+  },
+  {
     slug: "veien-til-fysisk-ki",
     title: "Veien til fysisk KI: Norwegian Robotics Cluster event on physical AI",
     date: "2026-11-28",
