@@ -237,4 +237,12 @@ test("member organisations are indexed by city, including Norwegian letters", ()
   assert.match(`${bjorn.meta} ${bjorn.text}`, /AutoStore/);
   assert.equal(bjorn.href, "/members#bjorn-lier");
   assert.equal(bjorn.location, "");
+
+  const lierdalen = data.searchDocuments.find((document) => document.title === "Lierdalen AS");
+  assert.ok(lierdalen);
+  assert.match(`${lierdalen.meta} ${lierdalen.text}`, /Drammen/);
+  assert.match(`${lierdalen.meta} ${lierdalen.text}`, /Karakterløftet/);
+  assert.equal(lierdalen.href, "/members#lierdalen-as");
+  const drammen = searchDocuments(data.searchDocuments, "drammen");
+  assert.ok(drammen.some((hit) => hit.title === "Lierdalen AS" && hit.group === "Members"));
 });

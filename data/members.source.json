@@ -1123,6 +1123,28 @@
       "membership_status": "joined_by_email",
       "notes": "Asked to join as an individual member by email to Lars-Fredrik Forberg, 26 Nov 2026. Accepted the same day. His work email and phone are withheld from the public directory. No map pin, following the existing individual-member pattern.",
       "company_name": "Bjørn Lier"
+    },
+    {
+      "website": "https://www.karakterloftet.no",
+      "website_certainty": "verified",
+      "short_description": "Lierdalen AS is a Drammen company that develops Karakterløftet, an AI learning platform for upper-secondary students and teachers. The service brings together subject material, practice and AI support so students can work on their own understanding, and gives teachers help with follow-up.",
+      "description_source": "The about text on karakterloftet.no/om and the company's business address in Brønnøysundregistrene (org.nr. 931 275 739), checked 30 Nov 2026.",
+      "description_certainty": "verified",
+      "contact_person": "Trym",
+      "contact_email": "trym@lierdalen.no",
+      "contact_certainty": "verified",
+      "public_contact_email": null,
+      "public_contact_url": null,
+      "additional_contacts": [],
+      "logo_url": null,
+      "logo_certainty": "unknown",
+      "on_inception_list": false,
+      "on_calendar_guest_list": false,
+      "rsvp": null,
+      "introduced_at_meeting": false,
+      "membership_status": "joined_by_email",
+      "notes": "Lars-Fredrik asked to add Lierdalen as a member on 30 Nov 2026, after email the same day from Trym, business developer at Lierdalen AS, to sales@kineticblocks.com. Official name Lierdalen AS, org.nr. 931 275 739, business address Brandtenborggata 7, 3012 Drammen (Brønnøysund; address updated 28 Nov 2025). Registered NACE is 73.110 advertising agency; the public product is Karakterløftet, which karakterloftet.no/om says is owned by Lierdalen AS. lierdalen.no has no working website (SSL mismatch / 404 on 30 Nov 2026). No Lierdalen company logo was found on the domain or in the email; the Karakterløftet icon was not used, to avoid listing the product brand as the company logo. Personal email and phone from the correspondence are withheld from the public page. The 30 Nov email about collecting egocentric data from homes in Norway was treated as internal context only and not used in the public description.",
+      "company_name": "Lierdalen AS"
     }
   ],
   "declined_according_to_invitation": [

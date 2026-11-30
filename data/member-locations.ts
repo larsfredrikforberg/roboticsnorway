@@ -92,4 +92,11 @@ export const memberLocations: MemberLocation[] = [
     lng: 10.7522,
     certainty: "high",
   },
+  {
+    companyName: "Lierdalen AS",
+    city: "Drammen",
+    lat: 59.744,
+    lng: 10.2045,
+    certainty: "high",
+  },
 ];

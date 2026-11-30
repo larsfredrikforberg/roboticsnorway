@@ -23,6 +23,7 @@ test("public members are the founding organisations that were present", () => {
     "Kinetic Blocks AS",
     "Kristoffer Gjerde",
     "Laksiya Balasubramaniam",
+    "Lierdalen AS",
     "Lito",
     "Marselia Robotics",
     "Mechatronics Innovation Lab",
@@ -98,6 +99,12 @@ test("published websites and unconfirmed logos", () => {
   assert.equal(byName["TekView Electronics"].contactEmail, null);
   assert.equal(byName["TekView Electronics"].contactPerson, null);
   assert.match(byName["TekView Electronics"].description, /PCB design, embedded systems and power electronics/);
+  assert.equal(byName["Lierdalen AS"].website, "https://www.karakterloftet.no");
+  assert.equal(byName["Lierdalen AS"].logoUrl, null);
+  assert.equal(byName["Lierdalen AS"].slug, "lierdalen-as");
+  assert.equal(byName["Lierdalen AS"].contactEmail, null);
+  assert.equal(byName["Lierdalen AS"].contactPerson, null);
+  assert.match(byName["Lierdalen AS"].description, /Karakterløftet, an AI learning platform/);
   assert.equal(byName["Kinetic Blocks AS"].contactEmail, "sales@kineticblocks.com");
   assert.equal(byName["Laksiya Balasubramaniam"].membershipType, "individual");
   assert.equal(byName["Kristoffer Gjerde"].membershipType, "individual");
@@ -170,6 +177,7 @@ test("public organisation cards expose only generic company contacts, never a pe
     "tekviewelectronics@outlook.com",
     "sigrid.schaanning@cognite.com",
     "bjorn@revenueconnect.no",
+    "trym@lierdalen.no",
   ].map((email) => email.toLowerCase());
 
   for (const member of publicMembers()) {
@@ -200,5 +208,7 @@ test("internal source contacts are still available for admin export", () => {
   assert.equal(byName["Sigrid Schaanning"].contactEmail, "sigrid.schaanning@cognite.com");
   assert.equal(byName["Bjørn Lier"].contactPerson, "Bjørn Lier");
   assert.equal(byName["Bjørn Lier"].contactEmail, "bjorn@revenueconnect.no");
+  assert.equal(byName["Lierdalen AS"].contactPerson, "Trym");
+  assert.equal(byName["Lierdalen AS"].contactEmail, "trym@lierdalen.no");
   assert.equal(byName["Innovation Norway"], undefined);
 });
