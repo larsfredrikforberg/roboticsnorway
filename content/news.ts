@@ -81,6 +81,56 @@ const photoCredit = "Photos: Jonas Kloster";
 
 export const articles: NewsArticle[] = [
   {
+    slug: "arrow-intelligent-autonomous-vehicles-workshop",
+    title: "Arrow joins Robotics Norway and invites the network to a free workshop on autonomous vehicle electronics",
+    date: "2026-12-01",
+    order: 2,
+    tags: ["Events", "Network"],
+    place: "Scandic Lillestrøm",
+    excerpt:
+      "Arrow Electronics, a new Robotics Norway member, hosts the Intelligent Autonomous Vehicles Workshop with component suppliers on 19 January 2027 at Scandic Lillestrøm. The day has two presentation tracks, an exhibition with about 25 technology providers and a dinner, and attendance is free.",
+    blocks: [
+      {
+        type: "paragraph",
+        runs: [
+          { text: "Arrow Electronics, a supplier of electronic components with a strong focus on robotics, has joined Robotics Norway as a " },
+          { text: "member", href: "/members#arrow-electronics" },
+          { text: ". Arrow is hosting the Intelligent Autonomous Vehicles Workshop in Norway together with its suppliers on 19 January 2027, and has invited the Robotics Norway network." },
+        ],
+      },
+      heading("When, where and for whom"),
+      paragraph(
+        "The workshop runs from 09:00 to 17:00 on Tuesday 19 January 2027 at Scandic Lillestrøm, Stillverksveien 28, 2004 Lillestrøm, ten minutes from Oslo and the airport. Mingling and dinner follow after the programme. It is aimed at embedded designers, hardware designers, software and edge AI developers, and system architects.",
+      ),
+      paragraph(
+        "Attendance is free. Arrow says the event is sponsored by the suppliers, and that it includes lunch, refreshments and dinner in the evening. Arrow also says it wants to help the Norwegian electronics community around robotics, and can supply evaluation kits for processors and free samples for first prototypes and ramp-up.",
+      ),
+      heading("Two tracks and an exhibition"),
+      paragraph(
+        "The programme has a hardware track and a processing and application track, plus a full-day exhibition area with around 25 relevant technology providers. Two keynotes open the day. At 09:15, Six Robotics speaks on \"From Dev Kit to Deployed Fleet\", what a drone company actually needs from the edge stack. At 09:45, Qualcomm presents \"Advancing Physical AI with Qualcomm Dragonwing Robotics\".",
+      ),
+      paragraph(
+        "The hardware track brings Samtec, TE, ST, u-blox, Amphenol, Littelfuse and Intel, covering connectors, tamper detection sensors, power and MEMS, GNSS, interconnect, circuit protection and Intel's robotics and aerospace strategy. The processing and application track has Toradex, NXP (two sessions), Lantronix, NVIDIA, Ezurio and IMD Technologies, covering ready-to-deploy hardware and software, software defined radio, NVIDIA Jetson for autonomous machines, secure connected modules and matching processor performance to autonomy level.",
+      ),
+      paragraph(
+        "The presenter and exhibitor list in Arrow's invitation also names Ascend NTNU, Bourns, ConnectTech, Green Hills, Infineon, Lattice, Leopard Imaging, Microchip, Onsemi, Samesky, SECO, Skyworks, Vishay and Vortex NTNU. Arrow notes that some are not yet 100 per cent confirmed.",
+      ),
+      heading("Invitation and registration"),
+      {
+        type: "paragraph",
+        runs: [
+          { text: "The full invitation, agenda and list of presenters is in Arrow's attendee invitation, version 2.1 of 19 November 2026: " },
+          { text: "download the PDF", href: "/news/arrow-iav-workshop-2027-invite.pdf" },
+          { text: ". Registration is through " },
+          { text: "Arrow's registration form", href: "https://forms.office.com/r/2bj1R947VZ" },
+          { text: ". See all upcoming Robotics Norway events on the " },
+          { text: "events page", href: "/events" },
+          { text: "." },
+        ],
+      },
+    ],
+  },
+  {
     slug: "eu-must-lead-on-robotics",
     title: "Europe should lead on robotics and become the benchmark for physical AI, Commission envoy says",
     date: "2026-12-01",

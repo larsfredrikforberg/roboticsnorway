@@ -2,6 +2,7 @@ import { readFileSync, writeFileSync, existsSync, mkdirSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { charter } from "../content/charter";
+import { eventsPlainText } from "../content/events";
 import { articlePlainText, articles, formatNewsDate } from "../content/news";
 import { partners } from "../content/partners";
 import { memberLocations } from "../data/member-locations";
@@ -131,6 +132,15 @@ export function buildSearchCorpus(): SearchCorpus {
       location: "",
       text: articlePlainText(article),
     })),
+    {
+      id: "page-events",
+      group: "Events" as const,
+      title: "Events calendar",
+      meta: "Upcoming and past events",
+      href: "/events",
+      location: "",
+      text: `Events calendar. Upcoming and past events, trips and meetings. ${eventsPlainText()}`,
+    },
     ...documents.map((document) => ({
       id: `document-${document.slug}`,
       group: "Documents" as const,

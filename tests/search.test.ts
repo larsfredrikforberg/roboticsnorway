@@ -85,10 +85,15 @@ test("search finds the founding news article", () => {
   assert.equal(groupHits([news])[0]?.group, "News");
 });
 
-test("EU robotics lead is newest, then LOOK 2027 and TekView Electronics, Veien til fysisk KI, Ilya Orlov and five lessons, then Lito and Sonair, then Demo Day, Odense, Endwell and Norway at Slush, and the steering group article has no photos", () => {
+test("Arrow workshop is newest, then EU robotics lead, then LOOK 2027 and TekView Electronics, Veien til fysisk KI, Ilya Orlov and five lessons, then Lito and Sonair, then Demo Day, Odense, Endwell and Norway at Slush, and the steering group article has no photos", () => {
   const newest = articlesByDate()[0];
-  assert.equal(newest?.slug, "eu-must-lead-on-robotics");
+  assert.equal(newest?.slug, "arrow-intelligent-autonomous-vehicles-workshop");
   assert.equal(newest?.date, "2026-12-01");
+  const sameDay01 = articlesByDate().filter((article) => article.date === "2026-12-01");
+  assert.deepEqual(
+    sameDay01.map((article) => article.slug),
+    ["arrow-intelligent-autonomous-vehicles-workshop", "eu-must-lead-on-robotics"],
+  );
   const sameDay30 = articlesByDate().filter((article) => article.date === "2026-11-30");
   assert.deepEqual(
     sameDay30.map((article) => article.slug),

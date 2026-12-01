@@ -1055,6 +1055,28 @@
       "company_name": "Casper Robotics"
     },
     {
+      "website": "https://www.arrow.com",
+      "website_certainty": "verified",
+      "short_description": "Arrow Electronics supplies electronic components and has a strong focus on robotics. Its Norwegian team is hosting the free Intelligent Autonomous Vehicles Workshop with component suppliers at Scandic Lillestr\u00f8m on 19 January 2027. Arrow says it wants to help grow the electronics community around robotics, and can supply evaluation kits for processors and free samples for first prototypes and ramp-up.",
+      "description_source": "Membership email from Arrow, 1 Dec 2026, with the attached workshop invitation (v2.1, 19 Nov 2026); Arrow's office list at arrow.com (checked 1 Dec 2026).",
+      "description_certainty": "verified",
+      "contact_person": "Inge Hoivik",
+      "contact_email": null,
+      "contact_certainty": "unknown",
+      "public_contact_email": null,
+      "public_contact_url": null,
+      "additional_contacts": [],
+      "logo_url": null,
+      "logo_certainty": "unknown",
+      "on_inception_list": false,
+      "on_calendar_guest_list": false,
+      "rsvp": null,
+      "introduced_at_meeting": false,
+      "membership_status": "joined_by_email",
+      "notes": "Inge Hoivik (High-End Embedded System Architect) asked to join as a company member by email, 1 Dec 2026; Lars-Fredrik confirmed the same evening. Pin at Arrow's Stavanger office; Arrow also lists offices in Oslo and Nedre Vats. No logo saved (trademark). Personal email and phone withheld, also from the published PDF.",
+      "company_name": "Arrow Electronics"
+    },
+    {
       "website": "https://tekview.no",
       "website_certainty": "verified",
       "short_description": "TekView Electronics is an Oslo-based electronics design company working on PCB design, embedded systems and power electronics for companies and startups in energy, IoT and electric-vehicle technology. It is developing the TekView Micro Driver MD1, a compact IoT smart motor driver for DC motors and linear actuators, built for small robots and automation pilots. As a hardware and embedded partner in the network, TekView offers help with motor control, embedded software and PCB design.",

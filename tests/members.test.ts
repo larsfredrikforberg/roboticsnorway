@@ -8,6 +8,7 @@ test("public members are the founding organisations that were present", () => {
     "3LC",
     "AI Mad Lab",
     "Alex Moltzau",
+    "Arrow Electronics",
     "Autonomous Retail Norway AS",
     "Bjørn Lier",
     "bluZenit",

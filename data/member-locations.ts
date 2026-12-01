@@ -37,6 +37,7 @@ export const memberLocations: MemberLocation[] = [
   { companyName: "Hive Autonomy", city: "Kristiansand", lat: 58.1467, lng: 7.9956, certainty: "high" },
   { companyName: "Physical Robotics", city: "Moss", lat: 59.434, lng: 10.6577, certainty: "high" },
   { companyName: "Casper Robotics", city: "Stavanger", lat: 58.97, lng: 5.7331, certainty: "high" },
+  { companyName: "Arrow Electronics", city: "Stavanger", lat: 58.97, lng: 5.7331, certainty: "high" },
   { companyName: "ROBOXI", city: "Stavanger", lat: 58.97, lng: 5.7331, certainty: "high" },
   { companyName: "Mechatronics Innovation Lab", city: "Grimstad", lat: 58.3406, lng: 8.5934, certainty: "high" },
   { companyName: "Sonair", city: "Oslo", lat: 59.9139, lng: 10.7522, certainty: "high" },

@@ -1,7 +1,7 @@
 import MiniSearch from "minisearch";
 import type { SearchDocument, SearchGroup } from "@/lib/types";
 
-const GROUP_ORDER: SearchGroup[] = ["Charter", "News", "Documents", "Members", "Partners"];
+const GROUP_ORDER: SearchGroup[] = ["Charter", "News", "Events", "Documents", "Members", "Partners"];
 
 const STOPWORDS = new Set([
   "a",
@@ -133,8 +133,11 @@ const GROUP_TERMS: Record<string, SearchGroup> = {
   article: "News",
   articles: "News",
   charter: "Charter",
+  calendar: "Events",
   document: "Documents",
   documents: "Documents",
+  event: "Events",
+  events: "Events",
   member: "Members",
   members: "Members",
   news: "News",

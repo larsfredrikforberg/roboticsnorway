@@ -34,7 +34,7 @@ export async function generateMetadata({
 }
 
 function isExternalHref(href: string) {
-  return href.startsWith("https://") || href.startsWith("http://");
+  return href.startsWith("https://") || href.startsWith("http://") || href.endsWith(".pdf");
 }
 
 function RichText({ runs }: { runs: TextRun[] }) {
