@@ -56,6 +56,20 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
         ))}
       </ol>
       <p className="mt-8 leading-7">{project.interested}</p>
+      {project.documents && project.documents.length > 0 ? (
+        <>
+          <h2 className="mt-12 font-heading text-2xl text-navy">Documents</h2>
+          <ul className="mt-4 list-disc space-y-3 pl-5 leading-7">
+            {project.documents.map((document) => (
+              <li key={document.href}>
+                <Link href={document.href} className="text-navy hover:underline">
+                  {document.title}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </>
+      ) : null}
       <p className="mt-8 text-sm leading-6 text-muted-foreground">{project.note}</p>
     </article>
   );

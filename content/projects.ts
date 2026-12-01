@@ -8,6 +8,7 @@ export type Project = {
   timeline: { when: string; what: string }[];
   interested: string;
   note: string;
+  documents?: { title: string; href: string }[];
 };
 
 export const projects: Project[] = [
@@ -56,27 +57,28 @@ export const projects: Project[] = [
     summary:
       "A funded internationalisation project, separate from but anchored in the open Robotics Norway member network. It introduces a smaller group of Norwegian robotics companies to buyers, partners and investors in the San Francisco Bay Area.",
     paragraphs: [
-      "The founding-meeting slides described a group of 3–10 companies, and the Innovation Norway discussion a group of 5–10, with the Bay Area as a primary market. The project is a shared door opener, rather than each company building the same US contacts alone.",
-      "Innovation Norway’s San Francisco office is proposed as paid project manager and on-the-ground door opener under Innovation Norway’s bedriftsnettverk scheme. The grant discussed is up to about NOK 1 million per year for up to three years. A member company must be the legal applicant: Robotics Norway as such cannot apply. Kinetic Blocks AS is the proposed applicant and administrator for 2027, with a recommendation to consider a lead company registered outside Oslo because the Oslo office is often oversubscribed.",
-      "A letter of intent is required to apply and was to be circulated to interested parties. The December or January event is described as a preparatory activity before a formal project start on 1 January 2027. The application deadline cited in the materials is 1 December 2026.",
+      "The project is a shared door opener, rather than each company building the same US contacts alone. The founding materials described a group of three to ten companies, with the Bay Area as a primary market.",
+      "Innovation Norway’s San Francisco office is planned as project manager and on-the-ground door opener under Innovation Norway’s business network scheme (bedriftsnettverk). The scheme allows a grant of up to NOK 1 million per year for main projects of up to three years. A member company must be the legal applicant, because Robotics Norway as such cannot apply.",
+      "Participating companies sign a letter of intent as part of the application. An application is being prepared for the deadline of 1 December 2026 cited in the materials. Formal project start is 1 January 2027, if a grant is awarded.",
     ],
     elements: [
       "A shared door opener for buyers, partners and investors in the San Francisco Bay Area.",
-      "A preparatory event before Christmas 2026, late in the year, at Nordic Innovation House in Palo Alto or at Stanford. Stanford was recommended in the 29 October 2026 Innovation Norway San Francisco check-in. The invitation still names Nordic Innovation House for premises.",
-      "A study trip to San Francisco in April 2027, plus buyer meetings through the year.",
+      "An event at Stanford Robotics Center in January or February 2027, held in cooperation with Nordic Innovation House, where the participants present to local buyers, investors, researchers and students.",
+      "A study trip to San Francisco in April 2027, with buyer meetings through the year. The project materials also describe coordinating with the Norwegian Robotics Cluster’s US trip.",
+      "Further events and trade fairs in the region, attended together with Innovation Norway.",
     ],
     timeline: [
       {
-        when: "Before Christmas 2026",
-        what: "Preparatory event in Palo Alto or at Stanford.",
-      },
-      {
         when: "1 December 2026",
-        what: "Application deadline cited in the founding materials.",
+        what: "Application deadline cited in the project materials.",
       },
       {
         when: "1 January 2027",
         what: "Formal project start, if a grant is awarded.",
+      },
+      {
+        when: "January–February 2027",
+        what: "Event at Stanford Robotics Center, in cooperation with Nordic Innovation House.",
       },
       {
         when: "April 2027",
@@ -84,8 +86,16 @@ export const projects: Project[] = [
       },
     ],
     interested:
-      "Confirmed interest at the founding meeting, according to the meeting notes: Kinetic Blocks, Lito (Thomas), Hive Autonomy, and others (4–5 companies).",
-    note: "Compiled 6 November 2026 from the founding-meeting slides and meeting notes. This is not a formal signed project document.",
+      "Participating companies sign a letter of intent as part of the application. Further members of Robotics Norway may join.",
+    note: "Updated 1 December 2026 from the project description and the public founding and steering-group documents. This is not a formal signed project document.",
+    documents: [
+      { title: "Charter for Robotics Norway", href: "/documents/charter" },
+      { title: "Invitation to join Robotics Norway", href: "/documents/invitation" },
+      { title: "Robotics Norway – Founding meeting", href: "/documents/founding-meeting" },
+      { title: "Minutes – Robotics Norway founding meeting, 5 November 2026", href: "/documents/founding-meeting-minutes" },
+      { title: "Notice and agenda – Robotics Norway steering group meeting", href: "/documents/steering-group-notice" },
+      { title: "Minutes – Robotics Norway steering group meeting, 12 November 2026", href: "/documents/steering-group-minutes-2026-11-12" },
+    ],
   },
 ];
 
