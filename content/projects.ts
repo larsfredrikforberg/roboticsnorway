@@ -14,6 +14,43 @@ export type Project = {
 export const projects: Project[] = [
 
   {
+    slug: "nordic-robotics-hackathon",
+    title: "Nordic Robotics Hackathon",
+    status: "In preparation",
+    summary:
+      "A planned 48-hour hackathon that brings developers, students, startups and established robotics companies from Denmark, Norway, Finland and Sweden together around concrete tasks in robot manipulation, navigation and learning.",
+    paragraphs: [
+      "The event is intended as a shared meeting point for the Nordic robotics communities, so that work on the challenges yields technical results, new relationships across the four countries, and a basis for further cross-border collaboration.",
+      "It is planned as a Friday-to-Sunday event, with an opening on Friday afternoon and demonstrations and prizes on Sunday. Participants would work in teams of three to five, with a total of around 60 to 120 people and a spread between the Nordic countries to be agreed by the organisers. The programme is expected to include three or four challenges set by companies or public organisations, in areas such as pick-and-place, robot assistance in health and care, mobile robotics, and simulation or data collection for training. Robot arms, mobile platforms and possibly humanoids would be loaned from partners and labs, supplemented by simulation environments so that all teams can work in parallel. A jury drawn from the organisers and the challenge owners would assess technical quality, usefulness and the demonstration.",
+      "Robotics Norway is preparing the event as host in Norway, together with other Nordic robotics organisations. Partners, date and format remain to be confirmed. After the first event, the organisers intend to review the results and consider rotating the host role among the Nordic countries.",
+    ],
+    elements: [
+      "A 48-hour hackathon, Friday to Sunday, with opening on Friday afternoon and demonstrations and prizes on Sunday.",
+      "Teams of three to five, with participants from Denmark, Norway, Finland and Sweden.",
+      "Three or four challenges set by companies or public organisations, in areas such as pick-and-place, robot assistance in health and care, mobile robotics, and simulation or data collection for training.",
+      "Robot arms, mobile platforms and possibly humanoids loaned from partners and labs, supplemented by simulation environments.",
+      "A jury drawn from the organisers and the challenge owners.",
+    ],
+    timeline: [
+      {
+        when: "2026–2027",
+        what: "Planning, including confirmation of date, format and co-organisers.",
+      },
+      {
+        when: "Date not yet set",
+        what: "Nordic Robotics Hackathon, hosted in Norway.",
+      },
+      {
+        when: "After the event",
+        what: "Shared recap, publication of results, and a decision on rotating the host role among the Nordic countries.",
+      },
+    ],
+    interested:
+      "The hackathon is for developers, students, startups and established robotics companies in the Nordic countries, and for companies and public organisations that want to set a challenge or contribute hardware.",
+    note: "Compiled 3 December 2026 from the project draft. Date, format and budget remain to be confirmed with the co-organisers. This is not a formal signed project document.",
+  },
+
+  {
     slug: "rise-of-the-dragon",
     title: "Rise of the Dragon",
     status: "In preparation",
