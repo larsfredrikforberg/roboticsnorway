@@ -81,6 +81,107 @@ const photoCredit = "Photos: Jonas Kloster";
 
 export const articles: NewsArticle[] = [
   {
+    slug: "liu-leads-cluster-of-excellence-robotics-ai",
+    title: "Linköping University will lead Sweden's new cluster of excellence in robotics and AI",
+    date: "2026-12-03",
+    order: 1,
+    place: "Linköping",
+    excerpt:
+      "The Swedish Research Council and Vinnova have chosen Linköping University to host one of Sweden's clusters of excellence for breakthrough technologies. The Robotics Institute of Sweden, led by professor Fredrik Heintz, will receive SEK 425 million over five years, with a possible five-year extension.",
+    hero: {
+      src: "/news/liu-fredrik-heintz-robotics-institute.jpg",
+      alt: "Professor Fredrik Heintz standing in front of a building.",
+      width: 1200,
+      height: 675,
+      caption: "Professor Fredrik Heintz will lead the Robotics Institute of Sweden.",
+    },
+    photoCredit: "Photo: Anna Nilsen",
+    blocks: [
+      {
+        type: "paragraph",
+        runs: [
+          { text: "The Swedish Research Council and Vinnova have decided that Linköping University will host one of Sweden's clusters of excellence for breakthrough technologies. The Robotics Institute of Sweden will be led by Fredrik Heintz, professor of computer science at LiU, " },
+          { text: "the university announced on 2 December", href: "https://liu.se/en/news-item/excellens-inom-robotik-och-ai-till-liu" },
+          { text: "." },
+        ],
+      },
+      paragraph(
+        "The cluster's overarching goal is to establish a world-leading research environment for robotics and physical AI in real-world settings. The research will focus on how advanced AI and robotics can help address Europe's most pressing challenges for the future: strengthening competitiveness, welfare, sustainability and societal resilience.",
+      ),
+      paragraph(
+        "\"Robots will soon learn rather than be programmed, and they will understand and act in the physical world. But scientifically, it's difficult to get AI systems that have learnt from data to recognise when they're wrong and recover, especially in environments where data is scarce. This is a major part of the challenge,\" says Heintz.",
+      ),
+      heading("Trusted robotics"),
+      {
+        type: "figure",
+        credit: "Photo: Anna Nilsen",
+        figure: {
+          src: "/news/liu-fredrik-heintz-office.jpg",
+          alt: "Professor Fredrik Heintz sitting in a chair in an office.",
+          width: 900,
+          height: 599,
+          caption: "Professor Fredrik Heintz at the Department of Computer and Information Science.",
+        },
+      },
+      paragraph(
+        "Heintz explains that the aim is to develop robotics that can genuinely be trusted. \"With AI, robots can learn new tasks and adapt to new environments, but they're not yet reliable because they don't know when they're wrong. We'll develop AI-driven robots that can detect when something is about to go wrong and recover,\" he says.",
+      ),
+      paragraph(
+        "In occupations facing labour shortages, such as forestry, mining and factory work, as well as in healthcare, he believes that robotisation is no longer a distant vision but a necessity if Sweden is to maintain its competitiveness and welfare.",
+      ),
+      paragraph(
+        "\"AI is developing so rapidly, and the US and China are investing so heavily, that the EU and Sweden can't afford to delay taking this step. We also need to bring many different actors together to work as a whole and distinguish the real technological shift from the hype.\"",
+      ),
+      heading("Broad collaboration"),
+      paragraph(
+        "The cluster of excellence brings together researchers from universities in Linköping, Lund, Uppsala, Örebro, Luleå and Umeå, as well as Chalmers and KTH. A number of strategic partners will also join, providing real-world training environments where robotic systems can be put to the test and researchers can identify actual needs. These include underground mines, dense forests, active construction sites and complex production facilities.",
+      ),
+      {
+        type: "figure",
+        credit: "Photo: Fredrik Streiffert",
+        figure: {
+          src: "/news/liu-robot-dog-spot.jpg",
+          alt: "The robot dog Spot.",
+          width: 900,
+          height: 675,
+          caption: "Robotics Institute of Sweden will bring together universities and companies.",
+        },
+      },
+      paragraph(
+        "Alongside the technical research into robotics and AI-driven software, expertise in the humanities and social sciences will be an integral part of the work. \"We also want to study how AI robots change work and organisations, who bears responsibility when something goes wrong, and how regulations such as the AI Act should be applied in practice. Developing an understanding of these issues alongside the technology is essential for trust,\" says Heintz.",
+      ),
+      heading("SEK 425 million over five years"),
+      paragraph(
+        "The cluster of excellence will receive SEK 425 million from Vinnova and the Swedish Research Council over a five-year period, with the possibility of an extension for a further five years. The researchers' long-term ambition is to develop robotics and physical AI that are not only advanced but also reliable, fair and beneficial to society. They believe Sweden can establish itself as an international leader in responsible, human-centred robotics and physical AI.",
+      ),
+      {
+        type: "figure",
+        credit: "Image: Linköping University",
+        figure: {
+          src: "/news/liu-jan-ingvar-jonsson.jpg",
+          alt: "Vice-chancellor of LiU Jan-Ingvar Jönsson talking to a group of people.",
+          width: 900,
+          height: 599,
+          caption: "Vice-chancellor of LiU Jan-Ingvar Jönsson.",
+        },
+      },
+      paragraph(
+        "Jan-Ingvar Jönsson, vice-chancellor of Linköping University, sees the cluster of excellence as important recognition of the research and expertise at LiU. \"We're delighted to have been entrusted with leading this work together with so many strong universities and partners. This is an opportunity to build Sweden's strength in one of the most strategically important technology fields of the future,\" he says.",
+      ),
+      paragraph(
+        "In addition to leading one of the clusters, LiU is participating in two others, named Mastering Light and Situated Artificial Intelligence. Jönsson believes that international competition for both expertise and resources makes major national initiatives such as these clusters of excellence crucial to keeping pace with technological development.",
+      ),
+      {
+        type: "paragraph",
+        runs: [
+          { text: "\"For Sweden to compete internationally, we need to bring together our leading research environments and collaborate across university boundaries. It's by joining forces that we create genuine international competitiveness.\" This announcement was first published by " },
+          { text: "Linköping University", href: "https://liu.se/en/news-item/excellens-inom-robotik-och-ai-till-liu" },
+          { text: "." },
+        ],
+      },
+    ],
+  },
+  {
     slug: "arrow-intelligent-autonomous-vehicles-workshop",
     title: "Arrow joins Robotics Norway and invites the network to a free workshop on autonomous vehicle electronics",
     date: "2026-12-01",
