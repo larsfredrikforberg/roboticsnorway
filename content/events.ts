@@ -28,7 +28,7 @@ export const events: CalendarEvent[] = [
     sortDate: "2026-12-03",
     until: "2026-12-03",
     place: "Aker Tech House, Fornebu",
-    summary: "Fifteen companies pitch what they have built and tested over six months in the lab's first cohort.",
+    summary: "The founders of the lab's first cohort took the stage after six months of building and testing, and lab partners from industry shared how working with them has led to pilots.",
     status: "Confirmed",
     href: "/news/runway-fbu-lab-demo-day",
     hrefLabel: "Read the news story",

@@ -739,60 +739,70 @@ export const articles: NewsArticle[] = [
     tags: ["Events"],
     place: "Aker Tech House, Fornebu",
     excerpt:
-      "On Thursday 3 December, Runway FBU's Industrial AI & Robotics Lab presents its first cohort at Aker Tech House in Fornebu. Fifteen companies will pitch what they have built and tested over six months. Registration is on Luma.",
+      "On Thursday 3 December 2026, the founders of the first cohort of Runway FBU's Industrial AI & Robotics Lab took the stage at Demo Day at Aker Tech House in Fornebu, after six months of building and testing. Lab partners from Aker BP and Aker BioMarine shared how working with the founders has turned first meetings into pilots. Applications for Cohort 2 open in January.",
     hero: photo(
-      "/news/runway-fbu-lab-demo-day.jpg",
-      1403,
-      1402,
-      "The official poster for Industrial AI & Robotics Lab Demo Day on 3 December 2026 at Aker Tech House, Fornebu.",
+      "/news/runway-fbu-demo-day-lab-partners-stage.jpg",
+      720,
+      480,
+      "On stage at Industrial AI & Robotics Lab Demo Day at Aker Tech House, Fornebu. The slide, \"Our Lab Partners\", names Karen Czachorowski and Lars Kaasa.",
     ),
-    photoCredit: "Image: Runway FBU, from the official Luma event page",
+    photoCredit: "Photo: Benjamin Mortensen / Runway FBU",
     blocks: [
-      paragraph(
-        "Runway FBU, a Robotics Norway member, is hosting Industrial AI & Robotics Lab Demo Day on Thursday 3 December 2026 at Aker Tech House in Fornebu. The event runs from 16:00 to 22:00 and brings together more than 100 curated industry decision-makers, founders and investors. Fifteen companies from the Lab's first cohort will present what they have built and tested over six months. If a team catches a guest's attention, the organisers will help connect them to explore a pilot, partnership or investment. The afternoon is hosted by Sagar Chandna of Runway FBU / RunwayVC.",
-      ),
-      heading("The Lab"),
       {
         type: "paragraph",
         runs: [
-          { text: "The Industrial AI & Robotics Lab is a six-month applied programme at Aker Tech House, running from June to December 2026. According to " },
+          { text: "On Thursday 3 December 2026, " },
           { text: "Runway FBU", href: "https://runwayfbu.com/lab" },
-          { text: ", it brings technical founders together with industry partners to build, test and pilot industrial AI, autonomy and robotics on real problems, with real data and in real operating environments. The Lab is not an accelerator, and it does not take automatic equity. Runway FBU also runs a Tech Hub with more than 60 industrial tech companies at the same address, and is related to the venture fund RunwayVC." },
+          { text: ", a Robotics Norway member, held Industrial AI & Robotics Lab Demo Day at Aker Tech House in Fornebu. After six months of building and testing, the founders of the Lab's first cohort took the stage in front of industry leaders, investors and partners. \"Last night, our founders took the stage, and we couldn't have been prouder,\" Runway FBU wrote in its " },
+          { text: "wrap-up on LinkedIn", href: "https://www.linkedin.com/feed/update/urn:li:activity:7534597640446078977/" },
+          { text: ". \"This is just the beginning!\"" },
         ],
       },
       paragraph(
-        "The Lab is made possible with support from Innovation Norway and the partners Aker BP, Aker BioMarine, NorSea Group, Danske Bank, NTNU, UiT, HUB Ocean, REV Ocean, Accenture, Telenor, Energy Valley, Bærum Municipality and Akershus County Council.",
+        "The Cohort 1 teams named in the wrap-up are Digel, Saro Robotics, Eyer, TasteForge, Midpilot, Marselia Robotics, AVAILANT, Palindrome AI, SASTECH, Bevisera, Endwell, ANOX, Lodestone Labs and 3D-Components. Saro Robotics, Marselia Robotics and Endwell are also Robotics Norway members.",
       ),
-      heading("The programme"),
+      heading("The industry side"),
       paragraph(
-        "Welcome drinks in the Tech Hub begin at 16:00. At 16:30, Maria Katarina T. Michelsen will talk about six months inside the Lab: how it works, what the first cohort achieved, and what was learned from bringing founders and industry together.",
-      ),
-      paragraph(
-        "From 16:40, Matts Johansen, CEO of Aker BioMarine, will speak about what the company has gained from the Lab, including how first meetings turned into pilot agreements, and what those pilots have delivered so far. Aker BP then joins Michelsen on stage to discuss what it is like to be a Lab partner, what working directly with founders has opened up for the company, and where it sees opportunities for AI and robotics in oil and gas.",
-      ),
-      paragraph(
-        "From 17:00 to 18:15 the 15 Lab companies give short pitches on what they have built, what they have tested and what comes next. The companies on the programme are Digel, Saro Robotics, Eyer, TasteForge, Midpilot, Marselia Robotics, Availant, Palindrome AI, 3D Components, SASTECH, Lodestone Labs, Bevisera, Endwell, ANOX and Arctech Robotics.",
+        "Lab partners also took the stage. Runway FBU thanked Karen Czachorowski, PhD, and Lars Kaasa from Aker BP, and Matts Johansen, CEO of Aker BioMarine, for sharing the industry side of the story: first meetings that turned into pilots, technology already helping their teams, and plenty of learning on both sides.",
       ),
       {
-        type: "paragraph",
-        runs: [
-          { text: "Three of them are also Robotics Norway members: Saro Robotics, Marselia Robotics and Endwell. Sondre Bø Kongsgård, who started Endwell, will present why Endwell was started. Endwell has also built a " },
-          { text: "workspace for the robotics landscape in Norway", href: "/news/endwell-robotics-norway-workspace" },
-          { text: "." },
-        ],
+        type: "figure",
+        credit: "Photo: Natasha Janković Abbas / Pitch40, via LinkedIn",
+        figure: photo(
+          "/news/runway-fbu-demo-day-welcome-screen.jpg",
+          1152,
+          1536,
+          "The audience at Aker Tech House in front of the \"Welcome to Demo Day\" screen.",
+        ),
       },
+      heading("Voices from the room"),
       paragraph(
-        "At 18:15 the hosts will explain how Lab partners help shape which companies are scouted for the next cohort, and what it takes to join. From 18:30 to 22:00 there is food, drinks and time to meet the founders in the Cognite Lounge.",
+        "Natasha Janković Abbas of Pitch40 wrote that she left Demo Day \"with a great deal of learning and inspiration\". \"I saw solutions to problems I didn't know existed, and technology I honestly thought was not possible to build yet,\" she wrote. She highlighted how Aker BP and Matts Johansen help get pilots started and let founders test their technology in real environments, and added that she was pleased to see a good balance of female and male founders. She congratulated the founders on their pitches and the Runway FBU team on a strong programme.",
       ),
-      heading("Register on Luma"),
+      heading("From the pitches"),
+      paragraph(
+        "Philip Hodne, CEO of Midpilot, wrote that he and Thomas pitched Midpilot. This autumn the company launched an AI system that quality-assures bids for large tenders in the energy sector: it reads every page of the tender package, flags risks and reviews bid compliance. They presented case studies of the bid teams they have worked with, and Hodne is looking forward to scaling with customers in 2027.",
+      ),
+      paragraph(
+        "Ahead of the demo day, Ivar Sagemo, CEO of Eyer, wrote that Eyer would have four minutes in front of industrial partners and investors. Eyer learns the normal behaviour of each sensor signal on its own, he wrote, and sends an early alert with context when that behaviour changes. In a live proof of value at a manufacturing plant, Eyer flagged an evaporator upset 52 hours before it happened; that downtime lasted 18.5 hours and cost USD 462,000. Through the Lab, Eyer has worked with several Aker companies, with contracts signed, proof-of-value projects running and partnership agreements in progress.",
+      ),
       {
-        type: "paragraph",
-        runs: [
-          { text: "The event takes place at Aker Tech House, John Strandruds Vei 10, 1360 Fornebu. Registration is subject to host approval. " },
-          { text: "Register on Luma", href: "https://luma.com/w3ct1r90" },
-          { text: "." },
-        ],
+        type: "figure",
+        credit: "Photo: Benjamin Mortensen / Runway FBU",
+        figure: photo(
+          "/news/runway-fbu-demo-day-humanoid-lounge.jpg",
+          720,
+          480,
+          "A humanoid robot with one arm raised in the lounge at Aker Tech House, beside presenters with microphones.",
+        ),
       },
+      heading("A celebration, and Cohort 2"),
+      paragraph(
+        "Runway FBU thanked DLA Piper for sponsoring the drinks and helping give Cohort 1 a proper celebration. The Industrial AI & Robotics Lab and Demo Day were made possible by partners and supporters including Aker BP, Aker BioMarine, NorSea, Danske Bank, Innovation Norway, HUB Ocean, REV Ocean, Accenture, Telenor, NTNU, UiT – The Arctic University of Norway, Energy Valley, Bærum Municipality and Akershus County Council.",
+      ),
+      paragraph(
+        "The Lab is continuing. For startups, applications for Cohort 2 open in January, and companies can already register their interest. Runway FBU also invited industry companies curious about becoming a partner for Cohort 2 to have a chat with Sagar.",
+      ),
     ],
   },
   {
