@@ -15,6 +15,9 @@ export type CalendarEvent = {
   /** Internal link to the news story or project page. Never an external private link. */
   href?: string;
   hrefLabel?: string;
+  /** Public external page approved for the calendar (allowlisted in tests/events.test.ts). */
+  externalHref?: string;
+  externalLabel?: string;
 };
 
 export const events: CalendarEvent[] = [
@@ -136,6 +139,8 @@ export const events: CalendarEvent[] = [
     status: "Confirmed",
     href: "/news/look-2027",
     hrefLabel: "Read the news story",
+    externalHref: "https://www.norwegianspacecluster.no/look",
+    externalLabel: "LOOK at Norwegian Space Cluster",
   },
   {
     id: "veien-til-fysisk-ki",
@@ -231,6 +236,8 @@ export const events: CalendarEvent[] = [
     status: "Confirmed",
     href: "/news/look-2027",
     hrefLabel: "Read about LOOK 2027",
+    externalHref: "https://www.norwegianspacecluster.no/look",
+    externalLabel: "LOOK at Norwegian Space Cluster",
   },
 ];
 

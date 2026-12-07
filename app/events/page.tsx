@@ -29,6 +29,11 @@ function EventList({ items, past = false }: { items: CalendarEvent[]; past?: boo
               {event.hrefLabel ?? "Read more"}
             </Link>
           ) : null}
+          {event.externalHref ? (
+            <a href={event.externalHref} target="_blank" rel="noopener noreferrer" className="mt-4 ml-6 inline-block font-heading text-sm tracking-wide text-navy hover:underline">
+              {event.externalLabel ?? "Visit website"} ↗
+            </a>
+          ) : null}
         </li>
       ))}
     </ul>

@@ -24,7 +24,13 @@ test("calendar splits events into upcoming and past", () => {
   assert.equal(upcoming[0]?.id, "runway-fbu-demo-day");
 });
 
-test("no external links are published on the calendar", () => {
-  assert.ok(events.every((event) => !/https?:\/\//.test(JSON.stringify(event))));
+const approvedExternal = new Set(["https://www.norwegianspacecluster.no/look"]);
+
+test("only approved public external links are published on the calendar", () => {
+  for (const event of events) {
+    const { externalHref, ...rest } = event;
+    assert.ok(!/https?:\/\//.test(JSON.stringify(rest)), `${event.id} has an unapproved link`);
+    if (externalHref) assert.ok(approvedExternal.has(externalHref), `${event.id} external link is not approved`);
+  }
   assert.ok(!JSON.stringify(events).includes("vercel.app"));
 });
