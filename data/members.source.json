@@ -1211,6 +1211,28 @@
       "membership_status": "joined_by_email",
       "notes": "Applied by email to Lars-Fredrik Forberg on 8 Dec 2026 (\"Påmelding av InMind AS i Robotics Norway\"); Lars-Fredrik replied the same day and invited them to look at the projects page. Contact person is Fredrik Storflor Moen, CFO. Personal email and phone are withheld from the public page; inmind.no lists no company contact address, so public contact is empty. Logo is the official site logo from inmind.no (SVG), saved locally. Map pin is Trondheim city centre.",
       "company_name": "InMind AS"
+    },
+    {
+      "website": "https://tyo-automation.com/",
+      "website_certainty": "verified",
+      "short_description": "TYO Automation AS is a Norwegian robotics and automation supplier with offices in Klepp and Ålesund, serving customers across the country. It describes itself as Norway's original ABB Robotics partner and has delivered about 1,700 industrial robots and solutions to more than 400 customers in over ten countries. Its robot cells cover welding, palletising, machine tending and vision systems, increasingly with AI and sensors, and the company also builds its own solutions. The company says it has about 50 employees and is Norway's largest ABB Robotics integrator.",
+      "description_source": "Membership application email from Sturle Haaland (CEO), 8 Dec 2026, and tyo-automation.com (checked 8 Dec 2026). The website confirms 1,700 robots delivered, 400+ customers in more than ten countries, the ABB Robotics partner role, AI and sensors, and service across Norway. The 50 employees and \"largest ABB Robotics integrator in Norway\" are from the membership email only.",
+      "description_certainty": "verified",
+      "contact_person": "Sturle Haaland",
+      "contact_email": "sth@tyo-automation.com",
+      "contact_certainty": "verified",
+      "public_contact_email": "TYO@tyo-automation.com",
+      "public_contact_url": null,
+      "additional_contacts": [],
+      "logo_url": "/members/tyo-automation-logo.svg",
+      "logo_certainty": "verified",
+      "on_inception_list": false,
+      "on_calendar_guest_list": false,
+      "rsvp": null,
+      "introduced_at_meeting": false,
+      "membership_status": "joined_by_email",
+      "notes": "Sturle Haaland, CEO, wrote to Lars-Fredrik Forberg on 8 Dec 2026 (\"Membership in Robotics Norway\") saying TYO Automation wants to join, in reply to the invitation of 2 Nov 2026 (listed as Robotnorge/TYO Automation, Klepp). Lars-Fredrik replied the same day and pointed them to the projects page. Legal name is TYO Automation AS (Klepp; subsidiary TYO Automation Ålesund AS), part of the Endury group per tyo-automation.com. The invitation's \"Robotnorge\" name is not shown on the site and no relationship is asserted. Personal email and phone are withheld from the public page; the public contact is the company address TYO@tyo-automation.com published under \"Kontakt oss\" on the website. Logo is the official \"tyo\" wordmark from the site header, saved locally as SVG. Map pin is Klepp (Bedriftsvegen 25, Klepp Stasjon).",
+      "company_name": "TYO Automation AS"
     }
   ],
   "declined_according_to_invitation": [
@@ -1239,7 +1261,6 @@
     "Remora Robotics",
     "Manufacturing Technology Catapult (Raufoss)",
     "Skala Robotech (Lier / Drammen)",
-    "Robotnorge/TYO Automation (Klepp)",
     "Maskon (Stjørdal)",
     "Company in Skjeberg",
     "Robotic Innovation (invitation email sent to annette@roboticinnovation.no)"

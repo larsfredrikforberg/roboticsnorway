@@ -116,4 +116,12 @@ export const memberLocations: MemberLocation[] = [
     certainty: "high",
     note: "Trondheim city centre.",
   },
+  {
+    companyName: "TYO Automation AS",
+    city: "Klepp",
+    lat: 58.77,
+    lng: 5.63,
+    certainty: "high",
+    note: "Head office at Bedriftsvegen 25, Klepp Stasjon; also an office in Ålesund.",
+  },
 ];

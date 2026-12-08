@@ -49,6 +49,7 @@ test("public members are the founding organisations that were present", () => {
     "Startuplab",
     "Takt Logistikk",
     "TekView Electronics",
+    "TYO Automation AS",
     "Wybe Robotics",
   ]);
   assert.equal(names.includes("Innovation Norway"), false);
@@ -108,6 +109,12 @@ test("published websites and unconfirmed logos", () => {
   assert.equal(byName["InMind AS"].contactEmail, null);
   assert.equal(byName["InMind AS"].contactPerson, null);
   assert.match(byName["InMind AS"].description, /two-handed learning robot|Ingo, a two-handed/);
+  assert.equal(byName["TYO Automation AS"].website, "https://tyo-automation.com/");
+  assert.equal(byName["TYO Automation AS"].logoUrl, "/members/tyo-automation-logo.svg");
+  assert.equal(byName["TYO Automation AS"].slug, "tyo-automation-as");
+  assert.equal(byName["TYO Automation AS"].contactEmail, "TYO@tyo-automation.com");
+  assert.equal(byName["TYO Automation AS"].contactPerson, null);
+  assert.match(byName["TYO Automation AS"].description, /ABB Robotics partner/);
   assert.equal(byName["Lierdalen AS"].website, "https://www.karakterloftet.no");
   assert.equal(byName["Lierdalen AS"].logoUrl, null);
   assert.equal(byName["Lierdalen AS"].slug, "lierdalen-as");
@@ -188,6 +195,7 @@ test("public organisation cards expose only generic company contacts, never a pe
     "bjorn@revenueconnect.no",
     "trym@lierdalen.no",
     "fredrik.storflor@inmind.no",
+    "sth@tyo-automation.com",
     "cla@kpb.no",
   ].map((email) => email.toLowerCase());
 
@@ -223,5 +231,7 @@ test("internal source contacts are still available for admin export", () => {
   assert.equal(byName["Lierdalen AS"].contactEmail, "trym@lierdalen.no");
   assert.equal(byName["InMind AS"].contactPerson, "Fredrik Storflor Moen");
   assert.equal(byName["InMind AS"].contactEmail, "fredrik.storflor@inmind.no");
+  assert.equal(byName["TYO Automation AS"].contactPerson, "Sturle Haaland");
+  assert.equal(byName["TYO Automation AS"].contactEmail, "sth@tyo-automation.com");
   assert.equal(byName["Innovation Norway"], undefined);
 });
