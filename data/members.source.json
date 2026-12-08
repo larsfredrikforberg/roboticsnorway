@@ -1189,6 +1189,28 @@
       "membership_status": "joined_by_email",
       "notes": "Charlotte Lahnborg Alme of KPB, project manager for LOOK / Norwegian Space Cluster, asked by email on 30 Nov 2026 whether Robotics Norway could inform the network about LOOK and whether LOOK could become a member. Lars-Fredrik confirmed both the same day. LOOK is a national competition project, not a registered company in Brønnøysund. The public map pin is Stavanger, the venue of the 2027 final at Innovasjonsparken; the first final was in Kongsberg on 9 June 2026. The project manager sits at KPB in Bodø/Salten. Logo is the official circular mark from norwegianspacecluster.no/look, saved locally. Personal email and phone withheld from the public page.",
       "company_name": "LOOK"
+    },
+    {
+      "website": "https://www.inmind.no/",
+      "website_certainty": "verified",
+      "short_description": "InMind AS is a Trondheim robotics company working on physical AI and human-robot collaboration in industrial environments. It builds Ingo, a two-handed learning robot that picks up new tasks after a few repetitions, and the software around it. Ingo is aimed at pick-and-place and light assembly in electronics manufacturing.",
+      "description_source": "Membership application email from Fredrik Storflor Moen, 8 Dec 2026, and inmind.no (checked 8 Dec 2026).",
+      "description_certainty": "verified",
+      "contact_person": "Fredrik Storflor Moen",
+      "contact_email": "fredrik.storflor@inmind.no",
+      "contact_certainty": "verified",
+      "public_contact_email": null,
+      "public_contact_url": null,
+      "additional_contacts": [],
+      "logo_url": "/members/inmind-logo.svg",
+      "logo_certainty": "verified",
+      "on_inception_list": false,
+      "on_calendar_guest_list": false,
+      "rsvp": null,
+      "introduced_at_meeting": false,
+      "membership_status": "joined_by_email",
+      "notes": "Applied by email to Lars-Fredrik Forberg on 8 Dec 2026 (\"Påmelding av InMind AS i Robotics Norway\"); Lars-Fredrik replied the same day and invited them to look at the projects page. Contact person is Fredrik Storflor Moen, CFO. Personal email and phone are withheld from the public page; inmind.no lists no company contact address, so public contact is empty. Logo is the official site logo from inmind.no (SVG), saved locally. Map pin is Trondheim city centre.",
+      "company_name": "InMind AS"
     }
   ],
   "declined_according_to_invitation": [

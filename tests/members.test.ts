@@ -19,6 +19,7 @@ test("public members are the founding organisations that were present", () => {
     "Handprint",
     "Hive Autonomy",
     "Humanoid.guide",
+    "InMind AS",
     "Jona Engineering AS",
     "Kameleon Robotics",
     "Kinetic Blocks AS",
@@ -101,6 +102,12 @@ test("published websites and unconfirmed logos", () => {
   assert.equal(byName["TekView Electronics"].contactEmail, null);
   assert.equal(byName["TekView Electronics"].contactPerson, null);
   assert.match(byName["TekView Electronics"].description, /PCB design, embedded systems and power electronics/);
+  assert.equal(byName["InMind AS"].website, "https://www.inmind.no/");
+  assert.equal(byName["InMind AS"].logoUrl, "/members/inmind-logo.svg");
+  assert.equal(byName["InMind AS"].slug, "inmind-as");
+  assert.equal(byName["InMind AS"].contactEmail, null);
+  assert.equal(byName["InMind AS"].contactPerson, null);
+  assert.match(byName["InMind AS"].description, /two-handed learning robot|Ingo, a two-handed/);
   assert.equal(byName["Lierdalen AS"].website, "https://www.karakterloftet.no");
   assert.equal(byName["Lierdalen AS"].logoUrl, null);
   assert.equal(byName["Lierdalen AS"].slug, "lierdalen-as");
@@ -180,6 +187,7 @@ test("public organisation cards expose only generic company contacts, never a pe
     "sigrid.schaanning@cognite.com",
     "bjorn@revenueconnect.no",
     "trym@lierdalen.no",
+    "fredrik.storflor@inmind.no",
     "cla@kpb.no",
   ].map((email) => email.toLowerCase());
 
@@ -213,5 +221,7 @@ test("internal source contacts are still available for admin export", () => {
   assert.equal(byName["Bjørn Lier"].contactEmail, "bjorn@revenueconnect.no");
   assert.equal(byName["Lierdalen AS"].contactPerson, "Trym");
   assert.equal(byName["Lierdalen AS"].contactEmail, "trym@lierdalen.no");
+  assert.equal(byName["InMind AS"].contactPerson, "Fredrik Storflor Moen");
+  assert.equal(byName["InMind AS"].contactEmail, "fredrik.storflor@inmind.no");
   assert.equal(byName["Innovation Norway"], undefined);
 });

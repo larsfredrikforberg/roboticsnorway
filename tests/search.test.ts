@@ -171,12 +171,12 @@ test("search finds partner networks", () => {
   assert.ok(odense.some((hit) => hit.href === "/partners#odense-robotics" && hit.group === "Partners"));
 });
 
-const TRONDHEIM_MEMBERS = ["Saro Robotics", "PPM Robotics", "Handprint"];
+const TRONDHEIM_MEMBERS = ["Saro Robotics", "PPM Robotics", "Handprint", "InMind AS"];
 
 test("natural questions find members by city instead of letter fragments", () => {
   const question = searchDocuments(data.searchDocuments, "who are the members in trondheim?");
-  const questionTop = question.slice(0, 3);
-  assert.equal(questionTop.length, 3);
+  const questionTop = question.slice(0, 4);
+  assert.equal(questionTop.length, 4);
   assert.deepEqual(
     questionTop.map((hit) => hit.title).sort(),
     [...TRONDHEIM_MEMBERS].sort(),
@@ -184,7 +184,7 @@ test("natural questions find members by city instead of letter fragments", () =>
   assert.ok(questionTop.every((hit) => hit.group === "Members"));
 
   const city = searchDocuments(data.searchDocuments, "trondheim");
-  const cityTop = city.slice(0, 3).map((hit) => hit.title);
+  const cityTop = city.slice(0, 4).map((hit) => hit.title);
   for (const name of TRONDHEIM_MEMBERS) {
     assert.ok(cityTop.includes(name), `expected ${name} among top results for "trondheim", got ${cityTop.join(", ")}`);
   }

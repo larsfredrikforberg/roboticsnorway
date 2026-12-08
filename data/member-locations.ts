@@ -108,4 +108,12 @@ export const memberLocations: MemberLocation[] = [
     certainty: "high",
     note: "2027 final at Innovasjonsparken, Stavanger. The first final was in Kongsberg in 2026.",
   },
+  {
+    companyName: "InMind AS",
+    city: "Trondheim",
+    lat: 63.4305,
+    lng: 10.3951,
+    certainty: "high",
+    note: "Trondheim city centre.",
+  },
 ];

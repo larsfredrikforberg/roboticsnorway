@@ -55,9 +55,9 @@ function ask(question: unknown, ip = "1.2.3.4") {
 test("retrieval sends the Trondheim members as context", () => {
   const context = retrieveContext(data.searchDocuments, "who are the members in trondheim?");
   assert.ok(context.length > 0 && context.length <= 8);
-  const top = context.slice(0, 3).map((doc) => doc.title);
-  for (const name of ["Handprint", "PPM Robotics", "Saro Robotics"]) {
-    assert.ok(top.some((title) => title.includes(name)), `${name} in top 3: ${top.join(", ")}`);
+  const top = context.slice(0, 4).map((doc) => doc.title);
+  for (const name of ["Handprint", "InMind AS", "PPM Robotics", "Saro Robotics"]) {
+    assert.ok(top.some((title) => title.includes(name)), `${name} in top 4: ${top.join(", ")}`);
   }
   assert.ok(context.every((doc) => doc.url.startsWith("https://roboticsnorway.org")));
   assert.ok(context.every((doc) => doc.text.length <= 901));
