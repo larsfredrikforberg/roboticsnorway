@@ -19,7 +19,7 @@ export type MemberRecord = {
   joinedAt: string | null;
 };
 
-export type SearchGroup = "Charter" | "News" | "Events" | "Documents" | "Members" | "Partners";
+export type SearchGroup = "Charter" | "News" | "Interviews" | "Events" | "Documents" | "Members" | "Partners";
 
 export type SearchDocument = {
   id: string;

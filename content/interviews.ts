@@ -1,10 +1,10 @@
 /**
- * Unlisted interviews.
+ * Public interviews.
  *
- * These pages are reachable only by their direct URL (/interviews/<slug>). They are deliberately
- * NOT part of content/news.ts, so they never appear on the News index, the RSS feed, the sitemap,
- * the homepage, the search corpus, the navigation or the footer. Do not import this file from any
- * of those places.
+ * These pages are open at /interviews/<slug>, listed in the sitemap and the site search corpus, and
+ * indexable by search engines. They are deliberately NOT part of content/news.ts, so they never
+ * appear on the News index, the homepage Latest news, the RSS feed, the navigation or the footer.
+ * Do not import this file from those places.
  */
 
 export type InterviewLink = {
@@ -153,4 +153,15 @@ export const interviews: Interview[] = [
 
 export function getInterview(slug: string) {
   return interviews.find((interview) => interview.slug === slug) ?? null;
+}
+
+/** Plain text of an interview, for the site search corpus. */
+export function interviewPlainText(interview: Interview) {
+  const parts = [...interview.intro];
+  for (const block of interview.blocks) {
+    if (block.type === "answer") parts.push(...block.paragraphs);
+    else parts.push(block.text);
+  }
+  parts.push(...interview.sources.map((source) => source.label));
+  return parts.join("\n\n");
 }

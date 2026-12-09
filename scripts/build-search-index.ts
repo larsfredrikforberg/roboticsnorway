@@ -3,6 +3,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { charter } from "../content/charter";
 import { eventsPlainText } from "../content/events";
+import { interviewPlainText, interviews } from "../content/interviews";
 import { articlePlainText, articles, formatNewsDate } from "../content/news";
 import { partners } from "../content/partners";
 import { memberLocations } from "../data/member-locations";
@@ -131,6 +132,15 @@ export function buildSearchCorpus(): SearchCorpus {
       href: `/news/${article.slug}`,
       location: "",
       text: articlePlainText(article),
+    })),
+    ...interviews.map((interview) => ({
+      id: `interview-${interview.slug}`,
+      group: "Interviews" as const,
+      title: interview.title,
+      meta: formatNewsDate(interview.date),
+      href: `/interviews/${interview.slug}`,
+      location: "",
+      text: interviewPlainText(interview),
     })),
     {
       id: "page-events",

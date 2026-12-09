@@ -4,8 +4,9 @@ import { getInterview, interviews } from "@/content/interviews";
 import { formatNewsDate } from "@/content/news";
 
 /**
- * Unlisted interview page. Reachable by direct URL only: it is not linked from the site, not in the
- * sitemap, RSS feed or search corpus, and it asks search engines not to index or follow it.
+ * Public interview page. Indexed like other public pages and listed in the sitemap and site search,
+ * but deliberately not shown on the News front page, the homepage Latest news, the RSS feed,
+ * the header or the footer.
  */
 export function generateStaticParams() {
   return interviews.map((interview) => ({ slug: interview.slug }));
@@ -18,16 +19,10 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const interview = getInterview(slug);
-  const robots: Metadata["robots"] = {
-    index: false,
-    follow: false,
-    nocache: true,
-    googleBot: { index: false, follow: false, noimageindex: true },
-  };
-  if (!interview) return { title: "Not found", robots };
+  if (!interview) return { title: "Not found" };
   return {
     title: interview.title,
-    robots,
+    description: interview.intro[0],
     openGraph: { title: interview.title, type: "article" },
   };
 }
