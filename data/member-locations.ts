@@ -124,4 +124,12 @@ export const memberLocations: MemberLocation[] = [
     certainty: "high",
     note: "Head office at Bedriftsvegen 25, Klepp Stasjon; also an office in Ålesund.",
   },
+  {
+    companyName: "NeuroFlex Robotics AS",
+    city: "Grimstad",
+    lat: 58.3406,
+    lng: 8.5934,
+    certainty: "high",
+    note: "Office at Vestre Grøm 42, Grimstad.",
+  },
 ];

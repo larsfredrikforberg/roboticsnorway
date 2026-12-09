@@ -1233,6 +1233,28 @@
       "membership_status": "joined_by_email",
       "notes": "Sturle Haaland, CEO, wrote to Lars-Fredrik Forberg on 8 Dec 2026 (\"Membership in Robotics Norway\") saying TYO Automation wants to join, in reply to the invitation of 2 Nov 2026 (listed as Robotnorge/TYO Automation, Klepp). Lars-Fredrik replied the same day and pointed them to the projects page. Legal name is TYO Automation AS (Klepp; subsidiary TYO Automation Ålesund AS), part of the Endury group per tyo-automation.com. The invitation's \"Robotnorge\" name is not shown on the site and no relationship is asserted. Personal email and phone are withheld from the public page; the public contact is the company address TYO@tyo-automation.com published under \"Kontakt oss\" on the website. Logo is the official \"tyo\" wordmark from the site header, saved locally as SVG. Map pin is Klepp (Bedriftsvegen 25, Klepp Stasjon).",
       "company_name": "TYO Automation AS"
+    },
+    {
+      "website": "https://www.neuroflexrobotics.com/",
+      "website_certainty": "verified",
+      "short_description": "NeuroFlex Robotics AS is a Grimstad-based company developing the technology behind Voleris One, an active ankle-foot orthosis for people living with foot drop. Where a traditional orthosis holds the foot in a fixed position, Voleris One is built for intention-based movement, supporting the wearer's own movement rather than replacing it. The company grew out of a mechatronics bachelor project and was founded in 2024, and it develops the product together with orthopaedic clinics and clinicians. Voleris One is still in development and not yet for sale.",
+      "description_source": "neuroflexrobotics.com (home, Voleris One, About us and Contact pages, checked 9 Dec 2026). The site confirms the Grimstad location, the active ankle-foot orthosis for foot drop, intention-based movement, the 2024 start from a bachelor project, development with orthopaedic clinics, and that Voleris One is in development and not yet for sale.",
+      "description_certainty": "verified",
+      "contact_person": "Jakob Thygesen Saur",
+      "contact_email": "jakob.thygesen.saur@neuroflexrobotics.com",
+      "contact_certainty": "verified",
+      "public_contact_email": "contact@neuroflexrobotics.com",
+      "public_contact_url": null,
+      "additional_contacts": [],
+      "logo_url": "/members/neuroflex-robotics-logo.svg",
+      "logo_certainty": "verified",
+      "on_inception_list": false,
+      "on_calendar_guest_list": false,
+      "rsvp": null,
+      "introduced_at_meeting": false,
+      "membership_status": "joined_by_email",
+      "notes": "Jakob Thygesen Saur, Co-founder and CEO, accepted membership by email to Lars-Fredrik Forberg on 9 Dec 2026 (13:27 Oslo time) and asked to be listed as contact person, saying the necessary information is in his signature. Legal name is NeuroFlex Robotics AS (org.nr. 933 589 684, Vestre Grøm 42, 4887 Grimstad). Not on the invited, declined or earlier member lists. Personal email and phone are withheld from the public page; the public contact is the company address contact@neuroflexrobotics.com published on the Contact page of neuroflexrobotics.com. The internal contact email is the address Jakob wrote from; his signature and the website also show jakob@neuroflexrobotics.com. Logo is the official NeuroFlex Robotics wordmark from the site header of neuroflexrobotics.com (inline SVG), saved locally as SVG with the colours from the site's light theme and without the seasonal Christmas-hat decoration shown on the site in December. Map pin is Grimstad city centre.",
+      "company_name": "NeuroFlex Robotics AS"
     }
   ],
   "declined_according_to_invitation": [
