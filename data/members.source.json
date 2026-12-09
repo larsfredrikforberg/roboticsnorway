@@ -1255,6 +1255,30 @@
       "membership_status": "joined_by_email",
       "notes": "Jakob Thygesen Saur, Co-founder and CEO, accepted membership by email to Lars-Fredrik Forberg on 9 Dec 2026 (13:27 Oslo time) and asked to be listed as contact person, saying the necessary information is in his signature. Legal name is NeuroFlex Robotics AS (org.nr. 933 589 684, Vestre Grøm 42, 4887 Grimstad). Not on the invited, declined or earlier member lists. Personal email and phone are withheld from the public page; the public contact is the company address contact@neuroflexrobotics.com published on the Contact page of neuroflexrobotics.com. The internal contact email is the address Jakob wrote from; his signature and the website also show jakob@neuroflexrobotics.com. Logo is the official NeuroFlex Robotics wordmark from the site header of neuroflexrobotics.com (inline SVG), saved locally as SVG with the colours from the site's light theme and without the seasonal Christmas-hat decoration shown on the site in December. Map pin is Grimstad city centre.",
       "company_name": "NeuroFlex Robotics AS"
+    },
+    {
+      "website": "https://www.sintef.no/en/all-employees/employee/ashish.rauniyar/",
+      "website_certainty": "verified",
+      "membership_kind": "individual",
+      "affiliation": "Research Scientist, SINTEF Digital, Trondheim",
+      "short_description": "Research Scientist at SINTEF Digital in Trondheim, working on trustworthy and secure AI for autonomous systems and networks, edge AI, and 5G/6G communications. In robotics and physical AI, he is interested in making autonomous and connected systems resilient, secure and energy-efficient, for example through AI-driven security monitoring and edge-AI deployment. PhD in Computer Science from the University of Oslo, where he researched machine learning and AI for secure, energy-efficient and resilient IoT.",
+      "description_source": "Membership request email from Ashish Rauniyar to Lars-Fredrik Forberg, 9 Dec 2026; his SINTEF employee page (sintef.no, checked 9 Dec 2026), which confirms the title Research Scientist, SINTEF Digital, the Trondheim office and the PhD in Computer Science from the University of Oslo.",
+      "description_certainty": "verified",
+      "contact_person": "Ashish Rauniyar",
+      "contact_email": "ashish.rauniyar@sintef.no",
+      "contact_certainty": "verified",
+      "public_contact_email": null,
+      "public_contact_url": null,
+      "additional_contacts": [],
+      "logo_url": null,
+      "logo_certainty": "unknown",
+      "on_inception_list": false,
+      "on_calendar_guest_list": false,
+      "rsvp": null,
+      "introduced_at_meeting": false,
+      "membership_status": "joined_by_email",
+      "notes": "Applied to join as an individual member by email to Lars-Fredrik Forberg on 9 Dec 2026 (13:25 Oslo time, subject \"Membership in Robotics Norway\"), affiliated with SINTEF Digital, Trondheim. Added on Lars-Fredrik's instruction in the Robotics Norway Web chat, 9 Dec 2026. Individual member only; SINTEF as an organisation is not joining and stays on the invited-but-not-answered list (contact Aksel A. Transeth). His work email and phone are withheld from the public directory. No map pin, following the existing individual-member pattern.",
+      "company_name": "Ashish Rauniyar"
     }
   ],
   "declined_according_to_invitation": [

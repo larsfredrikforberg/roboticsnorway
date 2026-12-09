@@ -78,6 +78,10 @@ test("every public organisation has a city on the map, and individuals do not", 
     names.has("Bjørn Lier"),
     false,
   );
+  assert.equal(
+    names.has("Ashish Rauniyar"),
+    false,
+  );
   const look = mapped.find((member) => member.companyName === "LOOK");
   assert.equal(look?.city, "Stavanger");
   assert.equal(look?.lat, 58.97);

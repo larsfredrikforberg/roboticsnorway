@@ -9,6 +9,7 @@ test("public members are the founding organisations that were present", () => {
     "AI Mad Lab",
     "Alex Moltzau",
     "Arrow Electronics",
+    "Ashish Rauniyar",
     "Autonomous Retail Norway AS",
     "Bjørn Lier",
     "bluZenit",
@@ -150,6 +151,16 @@ test("published websites and unconfirmed logos", () => {
     byName["Bjørn Lier"].description,
     /helps robotics and industrial technology companies with go-to-market and sales/,
   );
+  assert.equal(byName["Ashish Rauniyar"].membershipType, "individual");
+  assert.equal(byName["Ashish Rauniyar"].affiliation, "Research Scientist, SINTEF Digital, Trondheim");
+  assert.equal(byName["Ashish Rauniyar"].slug, "ashish-rauniyar");
+  assert.equal(byName["Ashish Rauniyar"].contactEmail, null);
+  assert.equal(byName["Ashish Rauniyar"].contactPerson, null);
+  assert.equal(byName["Ashish Rauniyar"].website, "https://www.sintef.no/en/all-employees/employee/ashish.rauniyar/");
+  assert.match(
+    byName["Ashish Rauniyar"].description,
+    /trustworthy and secure AI for autonomous systems and networks/,
+  );
   assert.equal(
     byName["Alex Moltzau"].affiliation,
     "The Norwegian Government AI Unit; Visiting Policy Fellow at the University of Cambridge",
@@ -200,6 +211,7 @@ test("public organisation cards expose only generic company contacts, never a pe
     "tekviewelectronics@outlook.com",
     "sigrid.schaanning@cognite.com",
     "bjorn@revenueconnect.no",
+    "ashish.rauniyar@sintef.no",
     "trym@lierdalen.no",
     "fredrik.storflor@inmind.no",
     "sth@tyo-automation.com",
@@ -244,5 +256,7 @@ test("internal source contacts are still available for admin export", () => {
   assert.equal(byName["TYO Automation AS"].contactEmail, "sth@tyo-automation.com");
   assert.equal(byName["NeuroFlex Robotics AS"].contactPerson, "Jakob Thygesen Saur");
   assert.equal(byName["NeuroFlex Robotics AS"].contactEmail, "jakob.thygesen.saur@neuroflexrobotics.com");
+  assert.equal(byName["Ashish Rauniyar"].contactPerson, "Ashish Rauniyar");
+  assert.equal(byName["Ashish Rauniyar"].contactEmail, "ashish.rauniyar@sintef.no");
   assert.equal(byName["Innovation Norway"], undefined);
 });

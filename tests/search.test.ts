@@ -251,6 +251,12 @@ test("member organisations are indexed by city, including Norwegian letters", ()
   assert.equal(bjorn.href, "/members#bjorn-lier");
   assert.equal(bjorn.location, "");
 
+  const ashish = data.searchDocuments.find((document) => document.title === "Ashish Rauniyar");
+  assert.ok(ashish);
+  assert.match(`${ashish.meta} ${ashish.text}`, /SINTEF Digital/);
+  assert.equal(ashish.href, "/members#ashish-rauniyar");
+  assert.equal(ashish.location, "");
+
   const lierdalen = data.searchDocuments.find((document) => document.title === "Lierdalen AS");
   assert.ok(lierdalen);
   assert.match(`${lierdalen.meta} ${lierdalen.text}`, /Drammen/);
