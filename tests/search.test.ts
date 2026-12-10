@@ -85,10 +85,12 @@ test("search finds the founding news article", () => {
   assert.equal(groupHits([news])[0]?.group, "News");
 });
 
-test("LiU cluster of excellence is newest, then Arrow workshop and EU robotics lead, then LOOK 2027 and TekView Electronics, Veien til fysisk KI, Ilya Orlov and five lessons, then Lito and Sonair, then Demo Day, Odense, Endwell and Norway at Slush, and the steering group article has no photos", () => {
+test("Helse Vest test arena is newest, then LiU cluster of excellence, then Arrow workshop and EU robotics lead, then LOOK 2027 and TekView Electronics, Veien til fysisk KI, Ilya Orlov and five lessons, then Lito and Sonair, then Demo Day, Odense, Endwell and Norway at Slush, and the steering group article has no photos", () => {
   const newest = articlesByDate()[0];
-  assert.equal(newest?.slug, "liu-leads-cluster-of-excellence-robotics-ai");
-  assert.equal(newest?.date, "2026-12-03");
+  assert.equal(newest?.slug, "helse-vest-testarena-teknologi");
+  assert.equal(newest?.date, "2026-12-10");
+  const liu = getArticle("liu-leads-cluster-of-excellence-robotics-ai");
+  assert.equal(liu?.date, "2026-12-03");
   const sameDay01 = articlesByDate().filter((article) => article.date === "2026-12-01");
   assert.deepEqual(
     sameDay01.map((article) => article.slug),

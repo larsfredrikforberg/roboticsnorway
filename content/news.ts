@@ -81,6 +81,77 @@ const photoCredit = "Photos: Jonas Kloster";
 
 export const articles: NewsArticle[] = [
   {
+    slug: "helse-vest-testarena-teknologi",
+    title: "Western Norway is building a hospital test arena for health technology, and sees a role for robotics companies",
+    date: "2026-12-10",
+    order: 1,
+    tags: ["Network"],
+    place: "Bergen",
+    excerpt:
+      "Helse Bergen, together with Helse Vest IKT, is moving Testarena Teknologi into new premises at Haukeland University Hospital: a 270 square metre, realistic hospital environment where suppliers can demonstrate, test and evaluate technology without disturbing patient care. Stig Atle Gjøen, who leads the work, told Robotics Norway that a collaboration could suit companies working in robotics.",
+    blocks: [
+      paragraph(
+        "Robotics Norway president Lars-Fredrik Forberg met Stig Atle Gjøen, head of the Building and Technology section in e-health at Helse Bergen, on 9 December 2026. Gjøen presented Testarena Teknologi, a hospital test arena run by Helse Bergen together with Helse Vest IKT, in the Western Norway Regional Health Authority (Helse Vest). He told Robotics Norway that he believes a collaboration could suit companies working in robotics.",
+      ),
+      heading("Test before you buy"),
+      paragraph(
+        "According to the presentation, the arena exists because health services keep introducing more technology into patient care, and new technology has to work together with work processes, buildings and clinical systems. Until now there has been no realistic environment for testing it before introduction. The aim is to test technology before investment and piloting, document its effect and the work processes around it, and do so without disturbing patient care. The presentation also points to an ageing population, a shortage of staff and a need for higher productivity as reasons to adopt technology faster.",
+      ),
+      paragraph(
+        "Testarena Teknologi covers technology trials, competence building, innovation and development with startups, process improvement, standardisation and recruitment, all in one realistic hospital setting where clinicians, technical staff and suppliers can work together. The presentation describes a path from clinical need to documented effect in five steps: need, develop, test, evaluate and take into use.",
+      ),
+      heading("What is already in the arena"),
+      paragraph(
+        "The arena already has complete or representative solutions from established suppliers and startups in several areas, including patient alerting and emergency alarms, digital supervision and presence radar, camera-assisted double-checking of medication, assault alarms, and differentiated sick signals. Suppliers named in the presentation include Ascom, Best, Sensio, Tellu, Teton, VitalThings, Eupnea, Quema, DrugCam, Securitas, Imatis, Pling and Helpingly. Results so far include testing and evaluating several solutions before clinical introduction, contributing to standardised patient alerting and alarm flows, trying out digital supervision and sensor technology, and supporting the planning of new hospital buildings and work processes.",
+      ),
+      paragraph(
+        "The equipment on the list today is mostly alarm systems, sensors and monitoring technology rather than robots. The interest for robotics lies in the setting: a place to try physical and AI-based solutions in a hospital ward, in interaction with the other systems a hospital runs, before anyone commits to buying them.",
+      ),
+      heading("New premises"),
+      paragraph(
+        "After a period in temporary premises, Helse Bergen is now moving on to new ones, and the presentation calls it Western Norway's largest test arena for health technology. The new space is a separate building near the hospital with 270 square metres of test area and 6.5 metres to the ceiling. It has three patient rooms, one with a bathroom, plus a nurses' station, a collaboration room, a medicine room and a technical room, and is set up for demonstration, testing, simulation and evaluation. The presentation says demand is growing with the Sentralblokken programme, other building projects in Helse Vest and ongoing digitalisation, and that more suppliers want to use the arena.",
+      ),
+      paragraph(
+        "Helse Vest RHF has granted the project NOK 1.2 million in innovation funds for 2026. The project is called \"Testarena Teknologi – faster and safer route from idea to implemented health technology\" in the original Norwegian list of awards.",
+      ),
+      heading("How suppliers can use it"),
+      paragraph(
+        "Suppliers can use the arena to demonstrate solutions to customers, experts and decision makers in a realistic hospital setting, to verify functionality, integrations and technical interplay before introduction, to simulate and document effect, workflow and usability, to develop products further together with clinical and technical specialists, and to take part in pilots, research and innovation projects. The service is paid, offered either as standard packages or as tailored projects, and includes access to floor space, specialists and technical expertise. Cooperation is possible with Helse Bergen, Helse Vest IKT, partners and regional innovation environments.",
+      ),
+      paragraph(
+        "The arena also aims to be a single entry point to regional, national and international test and innovation environments, and the presentation names Norway Health Tech (Testlandslaget Vest), NordicProof, NorTrials and HealthFjords.",
+      ),
+      heading("Why it matters for robotics"),
+      {
+        type: "paragraph",
+        runs: [
+          { text: "Robotics Norway has argued that robots for health and care need test arenas where they can be tried on real work operations before they meet patients and residents. In his commentary in Shifter, Lars-Fredrik Forberg called for test arenas and robot labs, with health and care as the first priority (" },
+          {
+            text: "read more",
+            href: "/news/one-million-humanoids-in-norway-by-2050",
+          },
+          { text: "). A hospital ward that can be used for simulation and evaluation outside clinical operation fits that need. Gjøen's suggestion to Robotics Norway is that the arena could be a place for robotics companies to test and demonstrate their solutions." },
+        ],
+      },
+      {
+        type: "paragraph",
+        runs: [
+          { text: "Sources: the presentation \"Testarena for teknologi og virksomhetsutvikling\" by Stig Atle Gjøen, Helse Bergen, shared with Robotics Norway on 9 December 2026; Helse Bergen's page " },
+          {
+            text: "Testarena for teknologi i Helse Bergen",
+            href: "https://www.helse-bergen.no/avdelinger/forskings-og-utviklingsavdelinga/e-helse/testarena-for-teknologi-i-helse-bergen/",
+          },
+          { text: " (in Norwegian); and Helse Vest RHF's news item " },
+          {
+            text: "18 prosjekt får innovasjonsmidlar frå Helse Vest RHF",
+            href: "https://www.helse-vest.no/nyheiter/nyheiter-2026/18-prosjekt-far-innovasjonsmidlar-fra-helse-vest-rhf/",
+          },
+          { text: " (in Norwegian, 1 June 2026)." },
+        ],
+      },
+    ],
+  },
+  {
     slug: "liu-leads-cluster-of-excellence-robotics-ai",
     title: "Linköping University will lead Sweden's new cluster of excellence in robotics and AI",
     date: "2026-12-03",
