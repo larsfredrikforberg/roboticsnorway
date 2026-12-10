@@ -87,12 +87,31 @@ export const articles: NewsArticle[] = [
     order: 1,
     tags: ["Network"],
     place: "Bergen",
+    hero: {
+      src: "/news/helse-vest-testarena-3d-overview.jpg",
+      alt: "3D rendering from above of the new Testarena Teknologi, a hospital ward with patient rooms, a nurses' station, a collaboration room, a medicine room and a technical room.",
+      width: 1620,
+      height: 971,
+      caption: "3D rendering of the new Testarena Teknologi at Haukeland University Hospital, with patient rooms, a nurses' station, a collaboration room, a medicine room and a technical room.",
+    },
+    photoCredit: "Images: Helse Bergen / Testarena Teknologi (presentation for suppliers, December 2026)",
     excerpt:
       "Helse Bergen, together with Helse Vest IKT, is moving Testarena Teknologi into new premises at Haukeland University Hospital: a 270 square metre, realistic hospital environment where suppliers can demonstrate, test and evaluate technology without disturbing patient care. Stig Atle Gjøen, who leads the work, told Robotics Norway that a collaboration could suit companies working in robotics.",
     blocks: [
       paragraph(
         "Robotics Norway president Lars-Fredrik Forberg met Stig Atle Gjøen, head of the Building and Technology section in e-health at Helse Bergen, on 9 December 2026. Gjøen presented Testarena Teknologi, a hospital test arena run by Helse Bergen together with Helse Vest IKT, in the Western Norway Regional Health Authority (Helse Vest). He told Robotics Norway that he believes a collaboration could suit companies working in robotics.",
       ),
+      {
+        type: "figure",
+        credit: "Images: Helse Bergen / Testarena Teknologi (presentation for suppliers, December 2026)",
+        figure: {
+          src: "/news/helse-vest-testarena-illustration.jpg",
+          alt: "Illustration of a nurse showing a tablet to an older man, with a humanoid robot standing beside them and charts on a screen in the background.",
+          width: 737,
+          height: 533,
+          caption: "Illustration from the presentation: a nurse, a patient and a humanoid robot, with health data on screen.",
+        },
+      },
       heading("Test before you buy"),
       paragraph(
         "According to the presentation, the arena exists because health services keep introducing more technology into patient care, and new technology has to work together with work processes, buildings and clinical systems. Until now there has been no realistic environment for testing it before introduction. The aim is to test technology before investment and piloting, document its effect and the work processes around it, and do so without disturbing patient care. The presentation also points to an ageing population, a shortage of staff and a need for higher productivity as reasons to adopt technology faster.",
@@ -114,6 +133,17 @@ export const articles: NewsArticle[] = [
       paragraph(
         "Helse Vest RHF has granted the project NOK 1.2 million in innovation funds for 2026. The project is called \"Testarena Teknologi – faster and safer route from idea to implemented health technology\" in the original Norwegian list of awards.",
       ),
+      {
+        type: "figure",
+        credit: "Images: Helse Bergen / Testarena Teknologi (presentation for suppliers, December 2026)",
+        figure: {
+          src: "/news/helse-vest-testarena-3d-rooms.jpg",
+          alt: "Three 3D renderings of rooms without a ceiling: a patient room with a hospital bed, a nurses' station with desks and computers, and a medicine room with shelves and worktops.",
+          width: 1037,
+          height: 341,
+          caption: "3D renderings of a patient room, the nurses' station and the medicine room in the new test arena. The rooms are shown without a ceiling.",
+        },
+      },
       heading("How suppliers can use it"),
       paragraph(
         "Suppliers can use the arena to demonstrate solutions to customers, experts and decision makers in a realistic hospital setting, to verify functionality, integrations and technical interplay before introduction, to simulate and document effect, workflow and usability, to develop products further together with clinical and technical specialists, and to take part in pilots, research and innovation projects. The service is paid, offered either as standard packages or as tailored projects, and includes access to floor space, specialists and technical expertise. Cooperation is possible with Helse Bergen, Helse Vest IKT, partners and regional innovation environments.",
