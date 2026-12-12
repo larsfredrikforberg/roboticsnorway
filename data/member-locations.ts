@@ -132,4 +132,12 @@ export const memberLocations: MemberLocation[] = [
     certainty: "high",
     note: "Office at Vestre Grøm 42, Grimstad.",
   },
+  {
+    companyName: "The Human Touch Robotics AS",
+    city: "Oslo",
+    lat: 59.9139,
+    lng: 10.7522,
+    certainty: "high",
+    note: "Address at Grorudveien 55, 0976 Oslo.",
+  },
 ];

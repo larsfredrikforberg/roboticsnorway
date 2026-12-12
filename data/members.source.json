@@ -1279,6 +1279,28 @@
       "membership_status": "joined_by_email",
       "notes": "Applied to join as an individual member by email to Lars-Fredrik Forberg on 9 Dec 2026 (13:25 Oslo time, subject \"Membership in Robotics Norway\"), affiliated with SINTEF Digital, Trondheim. Added on Lars-Fredrik's instruction in the Robotics Norway Web chat, 9 Dec 2026. Individual member only; SINTEF as an organisation is not joining and stays on the invited-but-not-answered list (contact Aksel A. Transeth). His work email and phone are withheld from the public directory. No map pin, following the existing individual-member pattern.",
       "company_name": "Ashish Rauniyar"
+    },
+    {
+      "website": "https://www.thtrobotics.com/",
+      "website_certainty": "verified",
+      "short_description": "The Human Touch Robotics AS (thtRobotics) is an Oslo-based company that develops AI-powered robotic systems for automated picking and packing, primarily for online grocery retailers, meal-kit companies and food producers. Its Noyce AI Pick & Pack system combines the proprietary adaptive gripper Dexter, the AI vision system DeepEye and the in-house Noyce Brain control software, which plans and coordinates pick-and-pack movements. This lets the robots handle a wide variety of products, including fragile and delicate items such as fresh produce. The company's mission is to make robotic automation more intelligent, adaptable and scalable.",
+      "description_source": "Membership application email from Andrija Milojevic (CEO and founder), 6 Dec 2026, checked against thtrobotics.com (home, About us and Grocery pages, 12 Dec 2026). The site confirms Noyce AI Pick & Pack, the adaptive Dexter gripper (handles items of varying size, shape and stiffness, including soft produce), DeepEye AI vision, the in-house Noyce Brain control layer, fragile and perishable items, and grocery and food handling. The customer groups \"online grocery retailers, meal-kit companies and food producers\", the \"without product-specific programming\" claim and the mission wording are from the email; the site lists grocery, food and beverage, pharma, e-commerce and automotive, and states a different mission (\"to become the global leader in adaptive robotics\"). The email's statements that the company is VC-backed and has operated since late 2022 are not on the site and are left out of the description.",
+      "description_certainty": "verified",
+      "contact_person": "Andrija Milojevic",
+      "contact_email": "andrija@thtrobotics.com",
+      "contact_certainty": "verified",
+      "public_contact_email": null,
+      "public_contact_url": "https://www.thtrobotics.com/get-started",
+      "additional_contacts": [],
+      "logo_url": "/members/thtrobotics-logo.svg",
+      "logo_certainty": "verified",
+      "on_inception_list": false,
+      "on_calendar_guest_list": false,
+      "rsvp": null,
+      "introduced_at_meeting": false,
+      "membership_status": "joined_by_email",
+      "notes": "Andrija Milojevic, CEO and founder, wrote to Lars-Fredrik Forberg on 6 Dec 2026 (19:04) asking to join Robotics Norway and named himself as contact person; Lars-Fredrik asked on 12 Dec 2026 (18:56) to add them. Legal name is THE HUMAN TOUCH ROBOTICS AS (org.nr. 929 350 200, founded 17 May 2022, business address Grorudveien 55, 0976 Oslo per Brønnøysundregistrene). The site footer gives the same address. Not a member before, and not on the invited or declined lists in the repo or the membership sheet. Personal email and phone are withheld from the public page. The site publishes no generic company email as a contact; support@thtrobotics.com appears only in the privacy policy for privacy and unsubscribe requests, so it is not used. The public contact is the company's \"Get in Touch\" contact form at https://www.thtrobotics.com/get-started. Logo is the official The Human Touch Robotics logo (geometric mark plus wordmark, dark #1D1D21) from the site header of thtrobotics.com, saved locally as SVG; source file on the site CDN: https://cdn.prod.website-files.com/67d18ba667e7fe9de677bad3/67d19164cea2c44cd0ab9e51_NOVI-LOGO-tHTR-_2-01white-01.svg.svg (the file name says \"white\" but the artwork is dark). The site footer uses a white version of the same logo. Map pin is Oslo city centre.",
+      "company_name": "The Human Touch Robotics AS"
     }
   ],
   "declined_according_to_invitation": [

@@ -51,6 +51,7 @@ test("public members are the founding organisations that were present", () => {
     "Startuplab",
     "Takt Logistikk",
     "TekView Electronics",
+    "The Human Touch Robotics AS",
     "TYO Automation AS",
     "Wybe Robotics",
   ]);
@@ -123,6 +124,13 @@ test("published websites and unconfirmed logos", () => {
   assert.equal(byName["NeuroFlex Robotics AS"].contactEmail, "contact@neuroflexrobotics.com");
   assert.equal(byName["NeuroFlex Robotics AS"].contactPerson, null);
   assert.match(byName["NeuroFlex Robotics AS"].description, /Voleris One/);
+  assert.equal(byName["The Human Touch Robotics AS"].website, "https://www.thtrobotics.com/");
+  assert.equal(byName["The Human Touch Robotics AS"].logoUrl, "/members/thtrobotics-logo.svg");
+  assert.equal(byName["The Human Touch Robotics AS"].slug, "the-human-touch-robotics-as");
+  assert.equal(byName["The Human Touch Robotics AS"].contactEmail, null);
+  assert.equal(byName["The Human Touch Robotics AS"].contactUrl, "https://www.thtrobotics.com/get-started");
+  assert.equal(byName["The Human Touch Robotics AS"].contactPerson, null);
+  assert.match(byName["The Human Touch Robotics AS"].description, /Noyce/);
   assert.equal(byName["Lierdalen AS"].website, "https://www.karakterloftet.no");
   assert.equal(byName["Lierdalen AS"].logoUrl, null);
   assert.equal(byName["Lierdalen AS"].slug, "lierdalen-as");
@@ -217,6 +225,7 @@ test("public organisation cards expose only generic company contacts, never a pe
     "sth@tyo-automation.com",
     "jakob.thygesen.saur@neuroflexrobotics.com",
     "jakob@neuroflexrobotics.com",
+    "andrija@thtrobotics.com",
     "cla@kpb.no",
   ].map((email) => email.toLowerCase());
 
@@ -256,6 +265,8 @@ test("internal source contacts are still available for admin export", () => {
   assert.equal(byName["TYO Automation AS"].contactEmail, "sth@tyo-automation.com");
   assert.equal(byName["NeuroFlex Robotics AS"].contactPerson, "Jakob Thygesen Saur");
   assert.equal(byName["NeuroFlex Robotics AS"].contactEmail, "jakob.thygesen.saur@neuroflexrobotics.com");
+  assert.equal(byName["The Human Touch Robotics AS"].contactPerson, "Andrija Milojevic");
+  assert.equal(byName["The Human Touch Robotics AS"].contactEmail, "andrija@thtrobotics.com");
   assert.equal(byName["Ashish Rauniyar"].contactPerson, "Ashish Rauniyar");
   assert.equal(byName["Ashish Rauniyar"].contactEmail, "ashish.rauniyar@sintef.no");
   assert.equal(byName["Innovation Norway"], undefined);
