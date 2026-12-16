@@ -56,6 +56,7 @@ test("public members are the founding organisations that were present", () => {
     "TekView Electronics",
     "The Human Touch Robotics AS",
     "TYO Automation AS",
+    "wheel.me",
     "Wybe Robotics",
   ]);
   assert.equal(names.includes("Innovation Norway"), false);
@@ -141,6 +142,14 @@ test("published websites and unconfirmed logos", () => {
   assert.equal(byName["Rolog Solutions AS"].contactUrl, "https://rolog.no/kontakt");
   assert.equal(byName["Rolog Solutions AS"].contactPerson, null);
   assert.match(byName["Rolog Solutions AS"].description, /markerless 3D SLAM/);
+  assert.equal(byName["wheel.me"].membershipType, "organisation");
+  assert.equal(byName["wheel.me"].website, "https://www.wheel.me/");
+  assert.equal(byName["wheel.me"].logoUrl, "/members/wheelme-logo.svg");
+  assert.equal(byName["wheel.me"].slug, "wheel-me");
+  assert.equal(byName["wheel.me"].contactEmail, "contact@wheel.me");
+  assert.equal(byName["wheel.me"].contactUrl, null);
+  assert.equal(byName["wheel.me"].contactPerson, null);
+  assert.match(byName["wheel.me"].description, /world's first autonomous wheel/);
   assert.equal(byName["Lierdalen AS"].website, "https://www.karakterloftet.no");
   assert.equal(byName["Lierdalen AS"].logoUrl, null);
   assert.equal(byName["Lierdalen AS"].slug, "lierdalen-as");
@@ -237,6 +246,7 @@ test("public organisation cards expose only generic company contacts, never a pe
     "jakob@neuroflexrobotics.com",
     "andrija@thtrobotics.com",
     "halldor@rolog.no",
+    "charlotte@wheel.me",
     "cla@kpb.no",
   ].map((email) => email.toLowerCase());
 
@@ -280,6 +290,8 @@ test("internal source contacts are still available for admin export", () => {
   assert.equal(byName["The Human Touch Robotics AS"].contactEmail, "andrija@thtrobotics.com");
   assert.equal(byName["Rolog Solutions AS"].contactPerson, "Halldor Arnarson");
   assert.equal(byName["Rolog Solutions AS"].contactEmail, "halldor@rolog.no");
+  assert.equal(byName["wheel.me"].contactPerson, "Charlotte Heggem");
+  assert.equal(byName["wheel.me"].contactEmail, "charlotte@wheel.me");
   assert.equal(byName["Ashish Rauniyar"].contactPerson, "Ashish Rauniyar");
   assert.equal(byName["Ashish Rauniyar"].contactEmail, "ashish.rauniyar@sintef.no");
   assert.equal(byName["Innovation Norway"], undefined);

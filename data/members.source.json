@@ -1379,6 +1379,28 @@
       "membership_status": "joined_by_email",
       "notes": "Asked to join Robotics Norway as an individual member by email to Lars-Fredrik Forberg on 16 Dec 2026, as Head of Robotics at wheel.me (office Karenslyst all\u00e9 55, 0277 Oslo). She asked whether more of the wheel.me team should sign up individually or whether wheel.me should join as a company; wheel.me is not a member. Her email linked only the wheel.me company page on LinkedIn (linkedin.com/company/24767015). Her personal profile https://www.linkedin.com/in/charlotteheggem/ was found by web search on 16 Dec 2026: the public profile is 'Charlotte Heggem - wheel.me', Oslo, with wheel.me as employer and posts about wheel.me hiring robotics software engineers; The Org lists Charlotte Heggem at wheel.me as Head of Robotics Software. Her work email and phone are withheld from the public directory. No map pin, following the existing individual-member pattern (Jing Lin).",
       "company_name": "Charlotte Heggem"
+    },
+    {
+      "website": "https://www.wheel.me/",
+      "website_certainty": "verified",
+      "short_description": "wheel.me is an Oslo-based robotics company that created the world's first autonomous wheel. Its autonomous wheels, Genius 2, turn existing carts, racks, trolleys and other objects into mobile robots for intralogistics and production, so companies can automate indoor material transport using their own equipment with minimal process changes. The robot software team is based in Oslo.",
+      "description_source": "wheel.me website (home, About us and Solutions pages, checked 16 Dec 2026) and the email from Charlotte Heggem (Head of Robotics) to Lars-Fredrik Forberg, 16 Dec 2026. The site confirms \"The world's first autonomous wheel, transforms any object into a mobile robot\", converting existing carts into autonomous robots, Genius 2 transforming racks and trolleys into self-driving robots, and autonomous intralogistics; About us says wheel.me created the world's first autonomous wheel. \"Intralogistics and production\" and the robot software team in Oslo are from the email.",
+      "description_certainty": "verified",
+      "contact_person": "Charlotte Heggem",
+      "contact_email": "charlotte@wheel.me",
+      "contact_certainty": "verified",
+      "public_contact_email": "contact@wheel.me",
+      "public_contact_url": null,
+      "additional_contacts": [],
+      "logo_url": "/members/wheelme-logo.svg",
+      "logo_certainty": "verified",
+      "on_inception_list": false,
+      "on_calendar_guest_list": false,
+      "rsvp": null,
+      "introduced_at_meeting": false,
+      "membership_status": "joined_by_email",
+      "notes": "Charlotte Heggem, Head of Robotics at wheel.me, asked by email to Lars-Fredrik Forberg on 16 Dec 2026 to join as an individual member and asked whether more of the wheel.me team should sign up individually or whether wheel.me should join as a company. Lars-Fredrik asked on 16 Dec 2026 to add wheel.me as a company member (\"Legg til wheel som bedriftsmedlem\"); Charlotte stays listed as an individual member. Contact person: Charlotte Heggem, Head of Robotics. Legal name is WHEEL.ME AS (org.nr. 912 794 385, business address Karenslyst all\u00e9 55, 0277 Oslo per Br\u00f8nn\u00f8ysundregistrene, founded 8 Nov 2013). The imprint on wheel.me gives Karenslyst All\u00e9 57, 0277 Oslo. Not a member before, and not on the invited or declined lists in the repo. LinkedIn company page: https://www.linkedin.com/company/24767015/ (given in her email). Her personal email and phone are withheld from the public page. The public contact is the generic company address contact@wheel.me, published as \"Email us\" on https://www.wheel.me/contact-us. Logo is the official wheel.me wordmark from the site header of wheel.me (https://cdn.prod.website-files.com/64a6d5b7273668a13afdff42/6769a0cc04ae660ed123d934_wheel-me-logo.svg, SVG). The header file is white, made for the dark header, so it was recoloured to the site's dark teal brand colour (#09465f) to show on the light member cards. Map pin is at the business address Karenslyst all\u00e9 55, Oslo.",
+      "company_name": "wheel.me"
     }
   ],
   "declined_according_to_invitation": [

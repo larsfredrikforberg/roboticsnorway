@@ -148,4 +148,12 @@ export const memberLocations: MemberLocation[] = [
     certainty: "high",
     note: "Business address at Granittveien 1, 8515 Narvik.",
   },
+  {
+    companyName: "wheel.me",
+    city: "Oslo",
+    lat: 59.9215,
+    lng: 10.6784,
+    certainty: "high",
+    note: "Business address at Karenslyst allé 55, 0277 Oslo.",
+  },
 ];
