@@ -140,4 +140,12 @@ export const memberLocations: MemberLocation[] = [
     certainty: "high",
     note: "Address at Grorudveien 55, 0976 Oslo.",
   },
+  {
+    companyName: "Rolog Solutions AS",
+    city: "Narvik",
+    lat: 68.4359,
+    lng: 17.4385,
+    certainty: "high",
+    note: "Business address at Granittveien 1, 8515 Narvik.",
+  },
 ];
