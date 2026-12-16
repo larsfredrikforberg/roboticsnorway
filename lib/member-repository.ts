@@ -25,6 +25,7 @@ function mapRow(row: MemberRow): MemberRecord {
     companyName: row.companyName,
     affiliation: row.affiliation,
     website: row.website,
+    linkedinUrl: null,
     logoUrl: row.logoUrl,
     description: row.description,
     contactPerson: row.contactPerson,

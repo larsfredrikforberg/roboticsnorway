@@ -16,15 +16,30 @@ export function IndividualCard({ member }: { member: MemberRecord }) {
       </CardHeader>
       <CardContent>
         <p className="leading-6 text-ink">{member.description}</p>
-        {member.website ? (
-          <a
-            href={member.website}
-            className="mt-4 inline-block text-sm text-flag hover:underline"
-            target="_blank"
-            rel="noreferrer"
-          >
-            {websiteLabel(member.website)}
-          </a>
+        {member.website || member.linkedinUrl ? (
+          <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm">
+            {member.website ? (
+              <a
+                href={member.website}
+                className="text-flag hover:underline"
+                target="_blank"
+                rel="noreferrer"
+              >
+                {websiteLabel(member.website)}
+              </a>
+            ) : null}
+            {member.linkedinUrl ? (
+              <a
+                href={member.linkedinUrl}
+                className="text-flag hover:underline"
+                target="_blank"
+                rel="noreferrer"
+                aria-label={`${member.companyName} on LinkedIn`}
+              >
+                LinkedIn
+              </a>
+            ) : null}
+          </div>
         ) : null}
       </CardContent>
     </Card>

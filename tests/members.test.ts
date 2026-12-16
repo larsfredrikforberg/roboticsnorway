@@ -21,6 +21,7 @@ test("public members are the founding organisations that were present", () => {
     "Hive Autonomy",
     "Humanoid.guide",
     "InMind AS",
+    "Jing Lin",
     "Jona Engineering AS",
     "Kameleon Robotics",
     "Kinetic Blocks AS",
@@ -281,4 +282,32 @@ test("internal source contacts are still available for admin export", () => {
   assert.equal(byName["Ashish Rauniyar"].contactPerson, "Ashish Rauniyar");
   assert.equal(byName["Ashish Rauniyar"].contactEmail, "ashish.rauniyar@sintef.no");
   assert.equal(byName["Innovation Norway"], undefined);
+});
+
+test("Jing Lin is published as an individual member without contact details", () => {
+  const byName = Object.fromEntries(publicMembers().map((member) => [member.companyName, member]));
+  const jing = byName["Jing Lin"];
+  assert.ok(jing);
+  assert.equal(jing.membershipType, "individual");
+  assert.equal(jing.affiliation, "Founder and CEO, ClarityChain");
+  assert.equal(jing.slug, "jing-lin");
+  assert.equal(jing.contactEmail, null);
+  assert.equal(jing.contactPerson, null);
+  assert.equal(jing.website, "https://claritychain.ai");
+  assert.equal(jing.linkedinUrl, "https://www.linkedin.com/in/linjing198/");
+  assert.match(jing.description, /Founder and CEO of ClarityChain/);
+});
+
+test("individual members link only confirmed LinkedIn profiles", () => {
+  const byName = Object.fromEntries(publicMembers().map((member) => [member.companyName, member]));
+  assert.equal(byName["Laksiya Balasubramaniam"].linkedinUrl, "https://www.linkedin.com/in/laksiya-balasubramaniam/");
+  assert.equal(byName["Alex Moltzau"].linkedinUrl, "https://www.linkedin.com/in/alexandermoltzau/");
+  assert.equal(byName["Ashish Rauniyar"].linkedinUrl, "https://www.linkedin.com/in/ashish-rauniyar-phd-99988218/");
+  assert.equal(byName["Kristoffer Gjerde"].linkedinUrl, null);
+  assert.equal(byName["Sigrid Schaanning"].linkedinUrl, null);
+  assert.equal(byName["Bjørn Lier"].linkedinUrl, null);
+  for (const member of publicMembers()) {
+    if (member.membershipType !== "individual") assert.equal(member.linkedinUrl, null, member.companyName);
+    if (member.linkedinUrl) assert.match(member.linkedinUrl, /^https:\/\/www\.linkedin\.com\/in\//, member.companyName);
+  }
 });

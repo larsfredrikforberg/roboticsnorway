@@ -9,6 +9,8 @@ export type MemberRecord = {
   companyName: string;
   affiliation: string | null;
   website: string | null;
+  /** LinkedIn profile of an individual member, shown on the individual member card. */
+  linkedinUrl: string | null;
   logoUrl: string | null;
   description: string;
   contactPerson: string | null;

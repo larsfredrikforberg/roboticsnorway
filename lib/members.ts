@@ -8,6 +8,7 @@ type SourceMember = {
   affiliation?: string | null;
   website: string | null;
   website_certainty?: string;
+  linkedin_url?: string | null;
   short_description: string | null;
   description_certainty?: string;
   contact_person: string | null;
@@ -113,6 +114,13 @@ function publishedWebsite(member: SourceMember) {
   return member.website;
 }
 
+function publishedLinkedin(member: SourceMember) {
+  if (membershipTypeOf(member) !== "individual") return null;
+  const url = member.linkedin_url?.trim() || null;
+  if (!url || !/^https:\/\/([a-z]{2,3}\.)?linkedin\.com\/in\//.test(url)) return null;
+  return url;
+}
+
 function publishedLogo(member: SourceMember) {
   if (!member.logo_url || member.logo_certainty !== "verified") return null;
   return member.logo_url;
@@ -192,6 +200,7 @@ function baseRecord(member: SourceMember): Omit<MemberRecord, "contactPerson" | 
     companyName: member.company_name,
     affiliation: membershipType === "individual" ? affiliation : null,
     website: publishedWebsite(member),
+    linkedinUrl: publishedLinkedin(member),
     logoUrl: publishedLogo(member),
     description: publishedDescription(member),
     status: "approved",
@@ -252,10 +261,17 @@ export function internalMembers(): MemberRecord[] {
 
 export const PUBLIC_DIRECTORY_EXCLUSIONS = new Set(["Innovation Norway"]);
 
+/** LinkedIn profile links live in the bundled source list; look them up by name for database rows. */
+export function linkedinFromSource(companyName: string): string | null {
+  const match = publicMembers().find((item) => item.companyName.toLowerCase() === companyName.toLowerCase());
+  return match?.linkedinUrl ?? null;
+}
+
 export function applyPublicContactPolicy(member: MemberRecord, publicByName?: Map<string, MemberRecord>): MemberRecord {
   if (PUBLIC_DIRECTORY_EXCLUSIONS.has(member.companyName)) {
     return member;
   }
+  member = { ...member, linkedinUrl: member.linkedinUrl ?? linkedinFromSource(member.companyName) };
   if (member.membershipType === "individual") {
     return { ...member, contactPerson: null, contactEmail: null, contactUrl: null };
   }

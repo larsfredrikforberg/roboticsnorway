@@ -11,6 +11,7 @@ const member: MemberRecord = {
   affiliation: null,
   companyName: 'Example, "Robotics"',
   website: "https://example.no",
+  linkedinUrl: null,
   logoUrl: null,
   description: "Line one\nLine two",
   contactPerson: "Ada",
