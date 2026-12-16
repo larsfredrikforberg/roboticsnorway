@@ -1354,6 +1354,31 @@
       "membership_status": "joined_by_email",
       "notes": "Added as an individual member on Lars-Fredrik Forberg's instruction in the Robotics Norway Web chat, 16 Dec 2026 ('Legg til Jing som personlig medlem'), who gave her LinkedIn profile https://www.linkedin.com/in/linjing198/. The profile belongs to Jing Lin, Oslo, Claritychain.ai. Not a member before, and not on the invited or declined lists in the repo. No email address recorded. No map pin, following the existing individual-member pattern.",
       "company_name": "Jing Lin"
+    },
+    {
+      "website": "https://www.wheel.me/",
+      "website_certainty": "verified",
+      "linkedin_url": "https://www.linkedin.com/in/charlotteheggem/",
+      "membership_kind": "individual",
+      "affiliation": "Head of Robotics, wheel.me",
+      "short_description": "Head of Robotics at wheel.me, which builds autonomous wheels that turn existing carts and other objects into mobile robots for intralogistics and production. She leads a team of six developers in Oslo, plus three working remotely, that owns the software on the robot end to end: from embedded firmware and the operating system, through robotics middleware and navigation, up to the APIs. The team also builds the over-the-air updates that keep robots in the field up to date.",
+      "description_source": "Membership request email from Charlotte Heggem (Head of Robotics, wheel.me) to Lars-Fredrik Forberg, 16 Dec 2026, which gives her title, the description of wheel.me's autonomous wheels, the team size and the scope of the robot software and OTA updates.",
+      "description_certainty": "verified",
+      "contact_person": "Charlotte Heggem",
+      "contact_email": "charlotte@wheel.me",
+      "contact_certainty": "verified",
+      "public_contact_email": null,
+      "public_contact_url": null,
+      "additional_contacts": [],
+      "logo_url": null,
+      "logo_certainty": "unknown",
+      "on_inception_list": false,
+      "on_calendar_guest_list": false,
+      "rsvp": null,
+      "introduced_at_meeting": false,
+      "membership_status": "joined_by_email",
+      "notes": "Asked to join Robotics Norway as an individual member by email to Lars-Fredrik Forberg on 16 Dec 2026, as Head of Robotics at wheel.me (office Karenslyst all\u00e9 55, 0277 Oslo). She asked whether more of the wheel.me team should sign up individually or whether wheel.me should join as a company; wheel.me is not a member. Her email linked only the wheel.me company page on LinkedIn (linkedin.com/company/24767015). Her personal profile https://www.linkedin.com/in/charlotteheggem/ was found by web search on 16 Dec 2026: the public profile is 'Charlotte Heggem - wheel.me', Oslo, with wheel.me as employer and posts about wheel.me hiring robotics software engineers; The Org lists Charlotte Heggem at wheel.me as Head of Robotics Software. Her work email and phone are withheld from the public directory. No map pin, following the existing individual-member pattern (Jing Lin).",
+      "company_name": "Charlotte Heggem"
     }
   ],
   "declined_according_to_invitation": [

@@ -14,6 +14,7 @@ test("public members are the founding organisations that were present", () => {
     "Bjørn Lier",
     "bluZenit",
     "Casper Robotics",
+    "Charlotte Heggem",
     "Dotspot",
     "Endwell",
     "Framdrift Innovasjon AS",
@@ -310,4 +311,21 @@ test("individual members link only confirmed LinkedIn profiles", () => {
     if (member.membershipType !== "individual") assert.equal(member.linkedinUrl, null, member.companyName);
     if (member.linkedinUrl) assert.match(member.linkedinUrl, /^https:\/\/www\.linkedin\.com\/in\//, member.companyName);
   }
+});
+
+test("Charlotte Heggem is published as an individual member without contact details", () => {
+  const byName = Object.fromEntries(publicMembers().map((member) => [member.companyName, member]));
+  const charlotte = byName["Charlotte Heggem"];
+  assert.ok(charlotte);
+  assert.equal(charlotte.membershipType, "individual");
+  assert.equal(charlotte.affiliation, "Head of Robotics, wheel.me");
+  assert.equal(charlotte.slug, "charlotte-heggem");
+  assert.equal(charlotte.contactEmail, null);
+  assert.equal(charlotte.contactPerson, null);
+  assert.equal(charlotte.website, "https://www.wheel.me/");
+  assert.equal(charlotte.linkedinUrl, "https://www.linkedin.com/in/charlotteheggem/");
+  assert.match(charlotte.description, /autonomous wheels that turn existing carts/);
+  const published = JSON.stringify(publicMembers());
+  assert.equal(published.includes("charlotte@wheel.me"), false);
+  assert.equal(/415\s?75\s?531/.test(published), false);
 });

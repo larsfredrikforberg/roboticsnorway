@@ -601,6 +601,15 @@
       "text": "Casper Robotics. Casper Robotics is building a new kind of warehouse robot that moves and stores pallets. A small team in Stavanger with deep roots in warehouse automation, it is working with partners on its first product.. Stavanger. https://casperrobotics.com"
     },
     {
+      "id": "member-charlotte-heggem",
+      "group": "Members",
+      "title": "Charlotte Heggem",
+      "meta": "",
+      "href": "/members#charlotte-heggem",
+      "location": "",
+      "text": "Charlotte Heggem. Head of Robotics, wheel.me. Head of Robotics at wheel.me, which builds autonomous wheels that turn existing carts and other objects into mobile robots for intralogistics and production. She leads a team of six developers in Oslo, plus three working remotely, that owns the software on the robot end to end: from embedded firmware and the operating system, through robotics middleware and navigation, up to the APIs. The team also builds the over-the-air updates that keep robots in the field up to date.. https://www.wheel.me/"
+    },
+    {
       "id": "member-dotspot",
       "group": "Members",
       "title": "Dotspot",
