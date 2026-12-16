@@ -304,9 +304,9 @@ test("individual members link only confirmed LinkedIn profiles", () => {
   assert.equal(byName["Laksiya Balasubramaniam"].linkedinUrl, "https://www.linkedin.com/in/laksiya-balasubramaniam/");
   assert.equal(byName["Alex Moltzau"].linkedinUrl, "https://www.linkedin.com/in/alexandermoltzau/");
   assert.equal(byName["Ashish Rauniyar"].linkedinUrl, "https://www.linkedin.com/in/ashish-rauniyar-phd-99988218/");
-  assert.equal(byName["Kristoffer Gjerde"].linkedinUrl, null);
-  assert.equal(byName["Sigrid Schaanning"].linkedinUrl, null);
-  assert.equal(byName["Bjørn Lier"].linkedinUrl, null);
+  assert.equal(byName["Kristoffer Gjerde"].linkedinUrl, "https://www.linkedin.com/in/kristoffergjerde/");
+  assert.equal(byName["Sigrid Schaanning"].linkedinUrl, "https://www.linkedin.com/in/sigrid-kj%C3%B8nn%C3%B8-schaanning/");
+  assert.equal(byName["Bjørn Lier"].linkedinUrl, "https://www.linkedin.com/in/bj%C3%B8rnlier/");
   for (const member of publicMembers()) {
     if (member.membershipType !== "individual") assert.equal(member.linkedinUrl, null, member.companyName);
     if (member.linkedinUrl) assert.match(member.linkedinUrl, /^https:\/\/www\.linkedin\.com\/in\//, member.companyName);
