@@ -81,6 +81,112 @@ const photoCredit = "Photos: Jonas Kloster";
 
 export const articles: NewsArticle[] = [
   {
+    slug: "oem-automatic-helping-machines-see",
+    title: "Helping Machines See, Understand and Act",
+    date: "2026-12-16",
+    order: 1,
+    tags: ["Network"],
+    place: "Sweden",
+    hero: {
+      src: "/news/oem-automatic-vision-products.jpg",
+      alt: "Computer vision and sensing products: an industrial vision sensor with lighting, a cylindrical 3D sensor, an embedded computer with Ethernet ports, a small camera module and a long 3D camera.",
+      width: 1600,
+      height: 805,
+      caption: "Cameras, sensors and computing hardware from OEM Automatic's Computer Vision range.",
+    },
+    photoCredit: "Images: OEM Automatic",
+    excerpt:
+      "Guest article by Mattias Andersson, Sales Manager Computer Vision at OEM Automatic, on why the Swedish automation supplier has joined Robotics Norway and how computer vision helps machines see, measure and understand their surroundings.",
+    blocks: [
+      paragraph("Guest article by Mattias Andersson, Sales Manager Computer Vision, OEM Automatic."),
+      paragraph(
+        "A robot does not only need to move. To operate intelligently and autonomously, it also needs to understand the world around it.",
+      ),
+      paragraph("That is where computer vision comes in."),
+      {
+        type: "paragraph",
+        runs: [
+          { text: "At " },
+          { text: "OEM Automatic", href: "/members#oem-automatic" },
+          { text: ", we have spent many years working with technologies that help machines see, measure and interpret their surroundings. Today, our Computer Vision team works closely with companies developing everything from industrial automation and quality inspection to robotics and autonomous systems." },
+        ],
+      },
+      paragraph(
+        "Joining Robotics Norway is therefore a natural step for us, and an opportunity to get closer to the people and companies shaping the future of robotics in Norway.",
+      ),
+      heading("It usually starts with a problem"),
+      paragraph(
+        "We represent a wide range of international technology manufacturers, but our work rarely starts with a specific product. More often, it starts with a challenge.",
+      ),
+      paragraph(
+        "How can a robot reliably identify an object before picking it up? How can an autonomous platform understand its surroundings? How do we capture sharp images of something moving quickly? Can 3D vision or LiDAR provide information that a conventional camera cannot? And where should all that data be processed?",
+      ),
+      paragraph("Solving these questions often requires more than selecting a camera."),
+      paragraph(
+        "The result might be a combination of an industrial camera, optics and lighting. In another application, it could mean 3D imaging, thermal vision or LiDAR. Increasingly, it also involves powerful edge computing, where AI models and image processing run directly inside the machine. Finding the right combination is the part we find most interesting.",
+      ),
+      {
+        type: "gallery",
+        frame: false,
+        credit: "Images: OEM Automatic",
+        figures: [
+          photo(
+            "/news/oem-automatic-trade-fair-robot-arm.jpg",
+            1065,
+            1600,
+            "Visitors look at a robot arm at a trade fair stand.",
+          ),
+          photo(
+            "/news/oem-automatic-trade-fair-conversation.jpg",
+            1065,
+            1600,
+            "A conversation with visitors at a trade fair stand, with a monitor showing a 3D model in the background.",
+          ),
+        ],
+      },
+      heading("From components to complete vision concepts"),
+      paragraph(
+        "OEM Automatic was founded in Tranås, Sweden, in 1974 and has been active in Norway since the early 1980s.",
+      ),
+      paragraph(
+        "A lot has changed since then, especially within imaging. Cameras have become faster and smaller, sensors offer significantly higher resolution, and computing power that once required a large industrial PC can now be integrated directly into a robot or autonomous platform. Our role has evolved along with that technology.",
+      ),
+      paragraph(
+        "Within Computer Vision, we work with industrial cameras, optics, lighting, 3D, LiDAR, thermal imaging and industrial computing. We also increasingly work with embedded technologies such as GMSL and MIPI cameras together with NVIDIA Jetson-based computing platforms. The interesting part is not any one of these technologies on its own. It is what becomes possible when they are combined correctly.",
+      ),
+      heading("Getting closer to Norwegian robotics"),
+      paragraph(
+        "My name is Mattias Andersson, and I am Sales Manager for Computer Vision at OEM Automatic. I am based in Sweden, but our team of 12 people and I spend a significant part of our time working with customers and technology companies in Norway.",
+      ),
+      paragraph(
+        "There is a particularly interesting mix here of robotics, maritime technology, autonomous systems, defense, industrial automation and advanced sensing. Many of these areas are also exactly where computer vision is developing the fastest. That is one of the main reasons we wanted to join Robotics Norway.",
+      ),
+      paragraph(
+        "For us, membership is not simply about presenting what OEM Automatic can offer. We want to meet the people behind the technology, understand the challenges Norwegian robotics companies are working on and exchange ideas and experience. We also hope that our network of technology manufacturers and our experience from many different vision applications can contribute something useful in return.",
+      ),
+      heading("The next generation of machines will see more"),
+      paragraph(
+        "Computer vision is changing quickly. AI is moving closer to the sensor. Edge computing is becoming more powerful. 2D cameras are increasingly being combined with 3D data, LiDAR and other sensing technologies. At the same time, robots are moving from controlled environments into far more complex ones.",
+      ),
+      paragraph(
+        "For developers, this creates both possibilities and new challenges. And for us, that is exactly what makes this field so exciting.",
+      ),
+      paragraph(
+        "We look forward to becoming part of the Robotics Norway community, meeting more of its members and seeing what we can build together. Because when a machine needs to see, measure or understand what is happening around it, that is usually where the interesting conversation begins.",
+      ),
+      {
+        type: "paragraph",
+        runs: [
+          { text: "Read more about OEM Automatic's " },
+          { text: "Computer Vision", href: "https://www.oemautomatic.se/produkter/computer-vision" },
+          { text: " offering, or find OEM Automatic on the " },
+          { text: "members page", href: "/members#oem-automatic" },
+          { text: "." },
+        ],
+      },
+    ],
+  },
+  {
     slug: "helse-vest-testarena-teknologi",
     title: "Western Norway is building a hospital test arena for health technology, and sees a role for robotics companies",
     date: "2026-12-10",
