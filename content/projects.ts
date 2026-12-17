@@ -52,40 +52,44 @@ export const projects: Project[] = [
 
   {
     slug: "rise-of-the-dragon",
-    title: "Rise of the Dragon",
+    title: "Norway China Robotics Import",
     status: "In preparation",
     summary:
-      "A China network, anchored in Robotics Norway, for members that see China as a market, a supply base, or both. It aims to give each participant a better chance of securing reliable suppliers, sound terms and commercial contracts than it would achieve alone.",
+      "A Robotics Norway initiative to help members learn how to import and deploy Chinese robots safely and lawfully, and to build the competence and infrastructure that Norwegian companies need to do this at scale.",
     paragraphs: [
-      "Asia is the world’s largest robotics market, and a growing share of the robots that Norwegian companies buy, lease and deploy, from industrial arms to humanoids, is manufactured in China. Within a few years, dozens and possibly hundreds of Norwegian companies are therefore likely to source, sell, lease and service Chinese robots as part of their business. Several Norwegian companies already import robots from China, and members of Robotics Norway have bought humanoid robots directly from Chinese manufacturers. The supply-chain links exist, although they are fragmented and have largely been built one company at a time.",
-      "The network works in three areas. It will carry out market studies of the Chinese and wider Asian robotics market, and it will map manufacturers, distributors and service partners along the supply chain. It will also coordinate companies that plan to deploy Chinese-built robots in Norway on common issues such as import, certification, service and spare parts. Members do not share prices or contract terms with one another.",
-      "Using Chinese technology in Norwegian products and services raises legitimate questions about security, data handling and dependency. These questions weigh most heavily in defence and security markets and less in commercial and industrial applications. The network treats the assessment and mitigation of these risks as an integral part of its work, so that participants share a common basis for deciding where Chinese robots and components are appropriate and where they are not.",
-      "The first step is an introductory meeting with Innovation Norway’s Asia advisers, planned before Christmas 2026. The meeting will map the opportunities and the support available through Innovation Norway’s offices in China and Asia, Norwegian embassies and the wider Team Norway apparatus. Depending on member interest and the results of that mapping, the network will consider applying to Innovation Norway’s business network programme (bedriftsnettverk). An applicant must come from outside Oslo, because Innovation Norway’s Oslo region has no budget for networks in 2027.",
+      "Asia is the world’s largest robotics market, and China already supplies most of the humanoid robots in use in Norway, which means that within a few years dozens and possibly hundreds of Norwegian companies are likely to buy, lease, deploy and service Chinese robots. Sourcing humanoids from China is demanding, since it requires access to the right manufacturers, an understanding of Chinese business culture and language, and control over security and regulatory requirements that are changing fast. China will require export licences for certain legged robots, integrated robot joints and related software and technology from 29 December 2026, and in Europe the new Machinery Regulation applies from 20 January 2027, followed by the Cyber Resilience Act and the AI Act’s requirements for AI built into products. Norwegian companies that address these questions one at a time will spend more and carry greater risk than companies that address them together.",
+      "Norway China Robotics Import has two mandates. The first is to learn how to import and deploy Chinese robots safely and lawfully in Norwegian industry, services and the public sector. The second is to build the competence and infrastructure that Norwegian companies need to do this at scale, including shared routines for supplier assessment, compliance, security testing, service and spare parts.",
+      "Experience among members shows that Chinese robots can send operational data to external servers without disclosing it, and that suppliers often expect data to flow to Chinese cloud and annotation services, which Norwegian customers cannot accept. Members have dealt with this by replacing the robots’ software and running all policies locally, although each company should not have to rediscover this on its own. The initiative will work towards a common Norwegian or Nordic approach to independent security testing, building on the formal tests that Fraunhofer carries out for the EU, and towards common requirements to suppliers on declarations of conformity, risk assessments, technical documentation and data flows, as well as clarity on importer responsibility when software is modified.",
+      "The work is organised in two layers. A joint programme covers what is relevant for all participants, namely Chinese export licensing, EU and Norwegian product and workplace rules, security and the general development of the Chinese robotics industry. Supplier searches, supplier meetings and site visits are tailored to each company and run as one-to-one projects or in small groups, with support from Innovation Norway’s market desk for Asia and its offices in China. Meetings and sparring with Innovation Norway in Norway are free of charge, while services delivered in China are charged at an hourly rate, of which small and medium-sized companies can have up to 50 percent covered, and participants always receive an estimate in advance. The network will consider applying to Innovation Norway’s business network programme (bedriftsnettverk) once member needs have been mapped, and the applicant must come from outside Oslo, since Innovation Norway’s Oslo region has no budget for networks in 2027.",
+      "Innovation Norway’s China AI & Tech Tour visits Beijing, Hangzhou and Shanghai from 19 to 23 April 2027 and has 20 places. The tour is a low-threshold starting point for members, and for their customers in transport, retail, health and the public sector who want to see what Chinese robotics can do in practice. A separate study trip for the network, which could also include Shenzhen and its component suppliers, has not been decided and depends on the interest and needs that members register in the coming weeks.",
     ],
     elements: [
-      "Market studies of the Chinese and wider Asian robotics market.",
-      "A map of manufacturers, distributors and service partners along the supply chain.",
-      "Coordination on import, certification, service and spare parts for companies that plan to deploy Chinese-built robots in Norway, without sharing prices or contract terms between members.",
-      "An introductory meeting with Innovation Norway’s Asia advisers, planned before Christmas 2026.",
-      "The Shenzhen study trip in Robotics Norway’s annual programme as a joint arena for meeting suppliers, once a date and programme are set.",
+      "A joint programme on Chinese export licensing, EU and Norwegian product and workplace rules, security and the development of the Chinese robotics industry.",
+      "Supplier searches, supplier meetings and site visits tailored to each company, as one-to-one projects or in small groups, with support from Innovation Norway’s market desk for Asia and its offices in China.",
+      "A common Norwegian or Nordic approach to independent security testing, and common requirements to suppliers on conformity, risk assessments, technical documentation and data flows.",
+      "Innovation Norway’s China AI & Tech Tour to Beijing, Hangzhou and Shanghai, 19 to 23 April 2027.",
     ],
     timeline: [
       {
-        when: "Before Christmas 2026",
-        what: "Introductory meeting with Innovation Norway’s Asia advisers.",
+        when: "29 December 2026",
+        what: "China requires export licences for certain legged robots, integrated robot joints and related software and technology.",
       },
       {
-        when: "2027",
-        what: "Possible application to Innovation Norway’s bedriftsnettverk programme, if there is member interest. The applicant must come from outside Oslo.",
+        when: "Before 13 January 2027",
+        what: "Companies interested in joining book an informal 30-minute call with Innovation Norway’s market desk for Asia, so that their ambitions and needs are included when the next steps are decided.",
       },
       {
-        when: "Date not yet set",
-        what: "Shenzhen study trip in Robotics Norway’s annual programme, as a joint arena for meeting suppliers.",
+        when: "20 January 2027",
+        what: "The EU Machinery Regulation applies, followed by the Cyber Resilience Act and the AI Act’s requirements for AI built into products.",
+      },
+      {
+        when: "19–23 April 2027",
+        what: "Innovation Norway’s China AI & Tech Tour to Beijing, Hangzhou and Shanghai.",
       },
     ],
     interested:
-      "The network is for companies that buy, lease, sell or service robots from Chinese manufacturers, companies planning to do so, and companies that see China or Asia as a market for their own products. The draft gives two member examples: Wybe deploys Chinese-built humanoid robots in European healthcare and hospitality, and Kinetic Blocks works with Chinese data vendors. Wybe has also described a responsible-sourcing approach in which the AI runs locally, the robot is only the body, and data stays in Norway rather than going through the manufacturer’s cloud.",
-    note: "Compiled 1 December 2026 from the project draft, including comments accepted the same day. This is not a formal signed project document.",
+      "The network is for companies that buy, lease, sell or service robots from Chinese manufacturers, companies planning to do so, and companies that see China or Asia as a market for their own products. The project document gives four examples: Wybe sources its humanoids from Chinese vendors, Kinetic Blocks lists data from Chinese data vendors, Alex Moltzau works in The Norwegian Government AI Unit and is a visiting policy fellow at the University of Cambridge, and Tekview sees China as relevant both as a supply base and as a market. Companies interested in joining can book an informal 30-minute call with Innovation Norway’s market desk for Asia before 13 January 2027, and then contact Robotics Norway about which products or solutions they are considering and whether their interest is supply, market or both.",
+    note: "Updated 17 December 2026 from the project document Norway China Robotics Import, which replaces the earlier working title Rise of the Dragon. This is not a formal signed project document.",
   },
   {
     slug: "door-to-the-bay-area",
