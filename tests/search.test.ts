@@ -85,13 +85,16 @@ test("search finds the founding news article", () => {
   assert.equal(groupHits([news])[0]?.group, "News");
 });
 
-test("OEM Automatic guest article is newest, then Helse Vest test arena, then LiU cluster of excellence, then Arrow workshop and EU robotics lead, then LOOK 2027 and TekView Electronics, Veien til fysisk KI, Ilya Orlov and five lessons, then Lito and Sonair, then Demo Day, Odense, Endwell and Norway at Slush, and the steering group article has no photos", () => {
+test("Nordic physical AI article is newest, then OEM Automatic guest article, then Helse Vest test arena, then LiU cluster of excellence, then Arrow workshop and EU robotics lead, then LOOK 2027 and TekView Electronics, Veien til fysisk KI, Ilya Orlov and five lessons, then Lito and Sonair, then Demo Day, Odense, Endwell and Norway at Slush, and the steering group article has no photos", () => {
   const newest = articlesByDate()[0];
-  assert.equal(newest?.slug, "oem-automatic-helping-machines-see");
-  assert.equal(newest?.date, "2026-12-16");
+  assert.equal(newest?.slug, "nordic-physical-ai-from-data-to-magasinx");
+  assert.equal(newest?.date, "2026-12-17");
+  const oem = getArticle("oem-automatic-helping-machines-see");
+  assert.equal(oem?.date, "2026-12-16");
+  assert.equal(articlesByDate()[1]?.slug, "oem-automatic-helping-machines-see");
   const helseVest = getArticle("helse-vest-testarena-teknologi");
   assert.equal(helseVest?.date, "2026-12-10");
-  assert.equal(articlesByDate()[1]?.slug, "helse-vest-testarena-teknologi");
+  assert.equal(articlesByDate()[2]?.slug, "helse-vest-testarena-teknologi");
   const liu = getArticle("liu-leads-cluster-of-excellence-robotics-ai");
   assert.equal(liu?.date, "2026-12-03");
   const sameDay01 = articlesByDate().filter((article) => article.date === "2026-12-01");

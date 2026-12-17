@@ -81,6 +81,139 @@ const photoCredit = "Photos: Jonas Kloster";
 
 export const articles: NewsArticle[] = [
   {
+    slug: "nordic-physical-ai-from-data-to-magasinx",
+    title: "Physical AI in the Nordics: from robot training data to MagasinX",
+    date: "2026-12-17",
+    order: 1,
+    tags: ["Commentary", "Network"],
+    place: "Oslo",
+    excerpt:
+      "Joseph Michael's new overview of Nordic physical AI and robotics startups captures a region moving from research demos to real deployments. Here is how Robotics Norway, Kinetic Blocks and our partners at MagasinX are building the shared infrastructure behind that momentum.",
+    blocks: [
+      {
+        type: "paragraph",
+        runs: [
+          { text: "In a new overview published on LinkedIn, " },
+          {
+            text: "Physical AI and Robotics Startups in the Nordics",
+            href: "https://www.linkedin.com/pulse/physical-ai-robotics-startups-nordics-joseph-michael-r6xnf/",
+          },
+          {
+            text: ", Joseph Michael maps out why the Nordic region has become one of Europe's strongest ecosystems for physical AI and robotics. Across Denmark, Finland, Norway and Sweden, teams are pairing decades of industrial and mechanical engineering with modern foundation models, computer vision and simulation — moving well beyond lab demos into factories, freight routes, farms, forests and homes.",
+          },
+        ],
+      },
+      {
+        type: "paragraph",
+        runs: [
+          {
+            text: "Reading the list from Oslo, what stands out is how much of this story is already connected across borders — and how many of the builders are active inside Robotics Norway. Several of the Norwegian companies highlighted in the article are members of our network, including ",
+          },
+          { text: "Sonair", href: "/members#sonair" },
+          { text: " (safety-certified 3D ultrasonic sensing) and " },
+          { text: "wheel.me", href: "/members#wheel-me" },
+          {
+            text: " (autonomous wheels that turn existing carts into mobile robots), alongside newer Norwegian hardware and data teams such as ",
+          },
+          { text: "Wybe Robotics", href: "/members#wybe-robotics" },
+          { text: " and " },
+          { text: "Lito", href: "/members#lito" },
+          { text: "." },
+        ],
+      },
+      heading("Building the data layer with Kinetic Blocks"),
+      paragraph(
+        "One theme that runs through the Nordic wave is that hardware alone is no longer the only bottleneck. As Michael's piece notes in its look at the data and understanding layer for physical AI, robots need large volumes of reliable, real-world training data to learn new skills outside tightly scripted factory cells.",
+      ),
+      {
+        type: "paragraph",
+        runs: [
+          { text: "That is the gap we are working on at " },
+          { text: "Kinetic Blocks", href: "https://kineticblocks.com" },
+          {
+            text: " (",
+          },
+          { text: "member profile", href: "/members#kinetic-blocks-as" },
+          {
+            text: "), which is building the first agentic marketplace for robot training data. Instead of relying on self-reported spreadsheets, Kinetic Blocks places a file-level check engine between data suppliers and robotics labs: hours, formats and stream synchronisation are measured directly against the files before a dataset is graded.",
+          },
+        ],
+      },
+      paragraph(
+        "Today, the marketplace brings together 300+ suppliers worldwide, with 2,000+ hours of robot training data already uploaded and 887,500+ hours available on request. That supply spans egocentric human video (787,500+ hours), exocentric and fixed-camera recordings (30,000+ hours), teleoperation rigs (25,500+ hours), handheld gripper / UMI demonstrations (10,000+ hours), gaming inputs (1,500+ hours) and simulation or synthetic data recorded to order.",
+      ),
+      paragraph(
+        "On top of the open marketplace, Kinetic Blocks is now building and testing two specialised agents — Kin for sellers and Kib for buyers — so that a supplier can package and list data directly from their own drives and a lab's evaluation agent can search checked listings or commission collector crews, while humans still approve every listing and every spend.",
+      ),
+      heading("From Stockholm's MagasinX to a Nordic Robotics Hackathon"),
+      paragraph(
+        "Michael's article also rightly spotlights MagasinX in Stockholm — the 15,000 m² hardware and physical AI hub that opened in April 2026 inside Frihamnen's historic 1930s Ford assembly plant, bringing labs, workshops, around 25 resident deep-tech companies and the KTH Robotics Society under one roof. Physical AI founders need physical space to test, break and rebuild hardware.",
+      ),
+      {
+        type: "paragraph",
+        runs: [
+          {
+            text: "To turn that shared Nordic infrastructure into hands-on collaboration, Robotics Norway is co-organising the first ",
+          },
+          { text: "Nordic Robotics Hackathon", href: "/projects/nordic-robotics-hackathon" },
+          {
+            text: " at MagasinX in Stockholm in Q1 2027, together with MagasinX, HackLab Robotics (the organisers behind the Berlin Robotics x AI hackathons) and the KTH Robotics Society, with partners in Denmark and Finland invited to join.",
+          },
+        ],
+      },
+      paragraph(
+        "The format is a 36-hour hands-on build where engineers, researchers and students from across the Nordics and Europe tackle real industry challenges — spanning humanoids and manipulation, logistics and warehousing, energy, fisheries and aquaculture, maritime and autonomous systems, and health and care. Challenge partners, hardware providers, sponsors and investors are being confirmed through mid-January 2027 ahead of the date announcement.",
+      ),
+      heading("Connecting the wider Nordic and global ecosystem"),
+      {
+        type: "paragraph",
+        runs: [
+          {
+            text: "Since our founding meeting on 5 November 2026 at ",
+          },
+          { text: "Startuplab", href: "/members#startuplab" },
+          {
+            text: " in Oslo, Robotics Norway has grown to 53 published members across startups, industrial suppliers, public-sector partners and individual engineers. Alongside the hackathon, the network is running concrete cross-border initiatives: ",
+          },
+          { text: "Norway China Robotics Import", href: "/projects/rise-of-the-dragon" },
+          {
+            text: " to help Norwegian companies evaluate and import robotics hardware responsibly, and ",
+          },
+          { text: "A door to the Bay Area", href: "/projects/door-to-the-bay-area" },
+          {
+            text: " to connect Norwegian founders with Silicon Valley's physical AI scene.",
+          },
+        ],
+      },
+      {
+        type: "paragraph",
+        runs: [
+          {
+            text: "At the same time, the Nordic links are getting tighter every week. Swedish computer vision and automation supplier ",
+          },
+          { text: "OEM Automatic", href: "/news/oem-automatic-helping-machines-see" },
+          { text: " recently joined the network, " },
+          { text: "Arrow Electronics", href: "/news/arrow-intelligent-autonomous-vehicles-workshop" },
+          { text: " is hosting an autonomous vehicle electronics workshop in Lillestrøm, " },
+          { text: "LOOK 2027", href: "/news/look-2027" },
+          {
+            text: " is challenging Norwegian robot developers in Stavanger, and we are building closer ties with ",
+          },
+          { text: "Odense Robotics", href: "/news/odense-robotics-gateway" },
+          { text: " in Denmark and Sweden's newly launched " },
+          {
+            text: "Robotics Institute of Sweden",
+            href: "/news/liu-leads-cluster-of-excellence-robotics-ai",
+          },
+          { text: "." },
+        ],
+      },
+      paragraph(
+        "The Nordics have a rare combination of industrial domain knowledge, robotics talent and a willingness to collaborate across small home markets. Overviews like Joseph Michael's show how far the region's startups have already come; our job now is to make sure the data, hardware hubs, hackathons and international bridges keep pace.",
+      ),
+    ],
+  },
+  {
     slug: "oem-automatic-helping-machines-see",
     title: "Helping Machines See, Understand and Act",
     date: "2026-12-16",
