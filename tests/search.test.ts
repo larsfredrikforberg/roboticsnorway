@@ -87,7 +87,7 @@ test("search finds the founding news article", () => {
 
 test("Nordic physical AI article is newest, then OEM Automatic guest article, then Helse Vest test arena, then LiU cluster of excellence, then Arrow workshop and EU robotics lead, then LOOK 2027 and TekView Electronics, Veien til fysisk KI, Ilya Orlov and five lessons, then Lito and Sonair, then Demo Day, Odense, Endwell and Norway at Slush, and the steering group article has no photos", () => {
   const newest = articlesByDate()[0];
-  assert.equal(newest?.slug, "nordic-physical-ai-from-data-to-magasinx");
+  assert.equal(newest?.slug, "nordic-physical-ai-from-norwegian-networks-to-magasinx");
   assert.equal(newest?.date, "2026-12-17");
   const oem = getArticle("oem-automatic-helping-machines-see");
   assert.equal(oem?.date, "2026-12-16");

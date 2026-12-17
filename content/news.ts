@@ -81,14 +81,14 @@ const photoCredit = "Photos: Jonas Kloster";
 
 export const articles: NewsArticle[] = [
   {
-    slug: "nordic-physical-ai-from-data-to-magasinx",
-    title: "Physical AI in the Nordics: from robot training data to MagasinX",
+    slug: "nordic-physical-ai-from-norwegian-networks-to-magasinx",
+    title: "Physical AI in the Nordics: from Norwegian networks to MagasinX",
     date: "2026-12-17",
     order: 1,
     tags: ["Commentary", "Network"],
     place: "Oslo",
     excerpt:
-      "Joseph Michael's new overview of Nordic physical AI and robotics startups captures a region moving from research demos to real deployments. Here is how Robotics Norway, Kinetic Blocks and our partners at MagasinX are building the shared infrastructure behind that momentum.",
+      "Joseph Michael's new overview of Nordic physical AI and robotics startups captures a region moving from research demos to real deployments. Here is how Robotics Norway and our Nordic partners are building collaboration across networks and borders behind that momentum.",
     blocks: [
       {
         type: "paragraph",
@@ -113,7 +113,7 @@ export const articles: NewsArticle[] = [
           { text: " (safety-certified 3D ultrasonic sensing) and " },
           { text: "wheel.me", href: "/members#wheel-me" },
           {
-            text: " (autonomous wheels that turn existing carts into mobile robots), alongside newer Norwegian hardware and data teams such as ",
+            text: " (autonomous wheels that turn existing carts into mobile robots), alongside newer Norwegian robotics teams such as ",
           },
           { text: "Wybe Robotics", href: "/members#wybe-robotics" },
           { text: " and " },
@@ -181,30 +181,6 @@ export const articles: NewsArticle[] = [
           },
         ],
       },
-      heading("Building the data layer with Kinetic Blocks"),
-      paragraph(
-        "One theme that runs through the Nordic wave is that hardware alone is no longer the only bottleneck. As Michael's piece notes in its look at the data and understanding layer for physical AI, robots need large volumes of reliable, real-world training data to learn new skills outside tightly scripted factory cells.",
-      ),
-      {
-        type: "paragraph",
-        runs: [
-          { text: "That is the gap we are working on at " },
-          { text: "Kinetic Blocks", href: "https://kineticblocks.com" },
-          {
-            text: " (",
-          },
-          { text: "member profile", href: "/members#kinetic-blocks-as" },
-          {
-            text: "), which is building the first agentic marketplace for robot training data. Instead of relying on self-reported spreadsheets, Kinetic Blocks places a file-level check engine between data suppliers and robotics labs: hours, formats and stream synchronisation are measured directly against the files before a dataset is graded.",
-          },
-        ],
-      },
-      paragraph(
-        "Today, the marketplace brings together 300+ suppliers worldwide, with 2,000+ hours of robot training data already uploaded and 887,500+ hours available on request. That supply spans egocentric human video (787,500+ hours), exocentric and fixed-camera recordings (30,000+ hours), teleoperation rigs (25,500+ hours), handheld gripper / UMI demonstrations (10,000+ hours), gaming inputs (1,500+ hours) and simulation or synthetic data recorded to order.",
-      ),
-      paragraph(
-        "On top of the open marketplace, Kinetic Blocks is now building and testing two specialised agents — Kin for sellers and Kib for buyers — so that a supplier can package and list data directly from their own drives and a lab's evaluation agent can search checked listings or commission collector crews, while humans still approve every listing and every spend.",
-      ),
       heading("Hackathons across national borders"),
       paragraph(
         "Michael's article also rightly spotlights MagasinX in Stockholm — the 15,000 m² hardware and physical AI hub that opened in April 2026 inside Frihamnen's historic 1930s Ford assembly plant, bringing labs, workshops, around 25 resident deep-tech companies and the KTH Robotics Society under one roof. Physical AI founders need physical space to test, break and rebuild hardware.",
@@ -269,7 +245,7 @@ export const articles: NewsArticle[] = [
         ],
       },
       paragraph(
-        "The Nordics have a rare combination of industrial domain knowledge, robotics talent and a willingness to collaborate across small home markets. Overviews like Joseph Michael's show how far the region's startups have already come; our job now is to make sure the data, hardware hubs, hackathons and international bridges keep pace.",
+        "The Nordics have a rare combination of industrial domain knowledge, robotics talent and a willingness to collaborate across small home markets. Overviews like Joseph Michael's show how far the region's startups have already come; our job now is to make sure the networks, hardware hubs, hackathons and international bridges keep pace.",
       ),
     ],
   },
