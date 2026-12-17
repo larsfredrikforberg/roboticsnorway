@@ -121,6 +121,66 @@ export const articles: NewsArticle[] = [
           { text: "." },
         ],
       },
+      heading("Norway's robotics networks collaborate through Robotics Norway"),
+      paragraph(
+        "All the robotics networks in Norway collaborate through Robotics Norway, which brings together the clusters, labs and communities that are building the country's physical AI ecosystem. Our network and cluster members include:",
+      ),
+      {
+        type: "paragraph",
+        runs: [
+          { text: "Norwegian Robotics Cluster", href: "/members#norwegian-robotics-cluster" },
+          {
+            text: " — the new industry cluster on Osterøy, funded by Innovation Norway and admitted to NIC Connect for 2027–2029, bringing together producers, integrators, end users, research, capital and public actors.",
+          },
+        ],
+      },
+      {
+        type: "paragraph",
+        runs: [
+          { text: "Necia Tech Cluster", href: "/members#necia" },
+          {
+            text: " — a cluster in Moss working on Industry 4.0, automation, AI and humanoid robotics, which is planning an international Robotics Expo in Moss (",
+          },
+          { text: "expo info site", href: "https://necia-robot-arena.lovable.app" },
+          { text: ")." },
+        ],
+      },
+      {
+        type: "paragraph",
+        runs: [
+          { text: "Runway FBU", href: "/members#runway-fbu" },
+          {
+            text: " — a tech hub at Aker Tech House, Fornebu, with an AI and Robotics Lab.",
+          },
+        ],
+      },
+      {
+        type: "paragraph",
+        runs: [
+          { text: "Mechatronics Innovation Lab (MiL)", href: "/members#mechatronics-innovation-lab" },
+          {
+            text: " — a lab in Grimstad working with robotics, AI and additive manufacturing.",
+          },
+        ],
+      },
+      {
+        type: "paragraph",
+        runs: [
+          { text: "AI Mad Lab", href: "/members#ai-mad-lab" },
+          {
+            text: " — a Nordic developer community for AI that runs monthly Mad Meetups at Startuplab in Oslo, with a focus on hard tech such as robotics, space, autonomy and drones.",
+          },
+        ],
+      },
+      {
+        type: "paragraph",
+        runs: [
+          { text: "Startuplab", href: "/members#startuplab" },
+          {
+            text: " — Norway's largest tech incubator, with a hardware and deep tech focus, which hosted our founding meeting.",
+          },
+        ],
+      },
       heading("Building the data layer with Kinetic Blocks"),
       paragraph(
         "One theme that runs through the Nordic wave is that hardware alone is no longer the only bottleneck. As Michael's piece notes in its look at the data and understanding layer for physical AI, robots need large volumes of reliable, real-world training data to learn new skills outside tightly scripted factory cells.",
@@ -145,7 +205,7 @@ export const articles: NewsArticle[] = [
       paragraph(
         "On top of the open marketplace, Kinetic Blocks is now building and testing two specialised agents — Kin for sellers and Kib for buyers — so that a supplier can package and list data directly from their own drives and a lab's evaluation agent can search checked listings or commission collector crews, while humans still approve every listing and every spend.",
       ),
-      heading("From Stockholm's MagasinX to a Nordic Robotics Hackathon"),
+      heading("Hackathons across national borders"),
       paragraph(
         "Michael's article also rightly spotlights MagasinX in Stockholm — the 15,000 m² hardware and physical AI hub that opened in April 2026 inside Frihamnen's historic 1930s Ford assembly plant, bringing labs, workshops, around 25 resident deep-tech companies and the KTH Robotics Society under one roof. Physical AI founders need physical space to test, break and rebuild hardware.",
       ),
@@ -153,11 +213,11 @@ export const articles: NewsArticle[] = [
         type: "paragraph",
         runs: [
           {
-            text: "To turn that shared Nordic infrastructure into hands-on collaboration, Robotics Norway is co-organising the first ",
+            text: "Robotics Norway is now working on hackathons at MagasinX in Stockholm and with Odense Robotics in Denmark. These hackathons are an attempt at collaboration across national borders, together with MagasinX, Odense Robotics, the KTH Robotics Society and HackLab Robotics. The first is the ",
           },
           { text: "Nordic Robotics Hackathon", href: "/projects/nordic-robotics-hackathon" },
           {
-            text: " at MagasinX in Stockholm in Q1 2027, together with MagasinX, HackLab Robotics (the organisers behind the Berlin Robotics x AI hackathons) and the KTH Robotics Society, with partners in Denmark and Finland invited to join.",
+            text: " at MagasinX in Stockholm in Q1 2027, organised by Robotics Norway together with MagasinX, HackLab Robotics (the organisers behind the Berlin Robotics x AI hackathons) and the KTH Robotics Society, with partners in Denmark and Finland invited to join.",
           },
         ],
       },
