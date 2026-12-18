@@ -20,6 +20,7 @@ test("public members are the founding organisations that were present", () => {
     "Framdrift Innovasjon AS",
     "Handprint",
     "Hive Autonomy",
+    "Humanoid Norge AS",
     "Humanoid.guide",
     "InMind AS",
     "Jing Lin",
@@ -150,6 +151,13 @@ test("published websites and unconfirmed logos", () => {
   assert.equal(byName["wheel.me"].contactUrl, null);
   assert.equal(byName["wheel.me"].contactPerson, null);
   assert.match(byName["wheel.me"].description, /world's first autonomous wheel/);
+  assert.equal(byName["Humanoid Norge AS"].membershipType, "organisation");
+  assert.equal(byName["Humanoid Norge AS"].website, "https://humanoidnorge.no");
+  assert.equal(byName["Humanoid Norge AS"].logoUrl, "/members/humanoid-norge-logo.png");
+  assert.equal(byName["Humanoid Norge AS"].slug, "humanoid-norge-as");
+  assert.equal(byName["Humanoid Norge AS"].contactEmail, null);
+  assert.equal(byName["Humanoid Norge AS"].contactPerson, null);
+  assert.match(byName["Humanoid Norge AS"].description, /humanoid robot with its own pilot/);
   assert.equal(byName["Lierdalen AS"].website, "https://www.karakterloftet.no");
   assert.equal(byName["Lierdalen AS"].logoUrl, null);
   assert.equal(byName["Lierdalen AS"].slug, "lierdalen-as");
@@ -247,6 +255,7 @@ test("public organisation cards expose only generic company contacts, never a pe
     "andrija@thtrobotics.com",
     "halldor@rolog.no",
     "charlotte@wheel.me",
+    "ingulf@humanoidnorge.no",
     "cla@kpb.no",
   ].map((email) => email.toLowerCase());
 

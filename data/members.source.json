@@ -1401,6 +1401,30 @@
       "membership_status": "joined_by_email",
       "notes": "Charlotte Heggem, Head of Robotics at wheel.me, asked by email to Lars-Fredrik Forberg on 16 Dec 2026 to join as an individual member and asked whether more of the wheel.me team should sign up individually or whether wheel.me should join as a company. Lars-Fredrik asked on 16 Dec 2026 to add wheel.me as a company member (\"Legg til wheel som bedriftsmedlem\"); Charlotte stays listed as an individual member. Contact person: Charlotte Heggem, Head of Robotics. Legal name is WHEEL.ME AS (org.nr. 912 794 385, business address Karenslyst all\u00e9 55, 0277 Oslo per Br\u00f8nn\u00f8ysundregistrene, founded 8 Nov 2013). The imprint on wheel.me gives Karenslyst All\u00e9 57, 0277 Oslo. Not a member before, and not on the invited or declined lists in the repo. LinkedIn company page: https://www.linkedin.com/company/24767015/ (given in her email). Her personal email and phone are withheld from the public page. The public contact is the generic company address contact@wheel.me, published as \"Email us\" on https://www.wheel.me/contact-us. Logo is the official wheel.me wordmark from the site header of wheel.me (https://cdn.prod.website-files.com/64a6d5b7273668a13afdff42/6769a0cc04ae660ed123d934_wheel-me-logo.svg, SVG). The header file is white, made for the dark header, so it was recoloured to the site's dark teal brand colour (#09465f) to show on the light member cards. Map pin is at the business address Karenslyst all\u00e9 55, Oslo.",
       "company_name": "wheel.me"
+    },
+    {
+      "website": "https://humanoidnorge.no",
+      "website_certainty": "verified",
+      "short_description": "Humanoid Norge AS rents out a humanoid robot with its own pilot for trade fairs, conferences, industry days and company events across Norway, and in Sweden and Denmark by agreement. The robot welcomes guests, joins in photos and can answer visitors' questions about what the host wants to share, while the pilot operates it safely throughout the day. The registered business activity is distribution of robots, software development and advisory services on the use of robots and software.",
+      "description_source": "Humanoid Norge website https://www.humanoidutleie.no/ (humanoidnorge.no redirects there; checked 18 Dec 2026): 'Leie humanoid robot til event og messe', the robot greets guests, joins photos and can answer questions, a pilot is included for the whole day, assignments across Norway and in Sweden and Denmark by agreement. Registered activity from Br\u00f8nn\u00f8ysundregistrene (org.nr. 935 211 816).",
+      "description_certainty": "verified",
+      "contact_person": "Marcus Horn",
+      "contact_email": null,
+      "contact_certainty": "verified",
+      "public_contact_email": null,
+      "public_contact_url": null,
+      "additional_contacts": [
+        "Ingulf Augustin Horn (board member; the website names Ingulf as the contact for enquiries, ingulf@humanoidnorge.no)"
+      ],
+      "logo_url": "/members/humanoid-norge-logo.png",
+      "logo_certainty": "verified",
+      "on_inception_list": false,
+      "on_calendar_guest_list": false,
+      "rsvp": null,
+      "introduced_at_meeting": false,
+      "membership_status": "joined_by_email",
+      "notes": "Lars-Fredrik Forberg asked on 18 Dec 2026 to add Dotspot and Humanoid Norway as members (\"Legg til Dotspot og Humanoid Norway som medlemmer\"). Dotspot is already a founding member. Humanoid Norway is HUMANOID NORGE AS (org.nr. 935 211 816, business address Topp\u00e5sjordet 3, 1352 Kols\u00e5s, B\u00e6rum, founded 28 Feb 2025 per Br\u00f8nn\u00f8ysundregistrene). Marcus Horn (Marcus Vincent Lorentzen Horn), co-founder and CEO of Dotspot, is daglig leder and chair of the board; board members are Elias Sebastian Figenschou-Bj\u00f8rne and Ingulf Augustin Horn. Marcus Horn replied to the Robotics Norway Christmas letter on 18 Dec 2026 with the note \"Humanoid Norge AS i Kina samarbeid\" ahead of his meeting with Lars-Fredrik the same day. Separate from the existing member Humanoid.guide (Stavanger, Christian Rokseth). Not a member before, and not on the invited or declined lists in the repo. The website publishes only the personal company address ingulf@humanoidnorge.no and no generic address, so no contact is shown publicly. Logo is the official HN monogram (orange on dark) used as the site icon of humanoidutleie.no (https://www.humanoidutleie.no/icon-192.png, PNG 192x192). No LinkedIn company page found. Map pin at Kols\u00e5s, B\u00e6rum.",
+      "company_name": "Humanoid Norge AS"
     }
   ],
   "declined_according_to_invitation": [

@@ -156,4 +156,12 @@ export const memberLocations: MemberLocation[] = [
     certainty: "high",
     note: "Business address at Karenslyst allé 55, 0277 Oslo.",
   },
+  {
+    companyName: "Humanoid Norge AS",
+    city: "Kolsås",
+    lat: 59.9136,
+    lng: 10.5119,
+    certainty: "high",
+    note: "Business address at Toppåsjordet 3, 1352 Kolsås (Bærum).",
+  },
 ];
