@@ -56,6 +56,26 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
         ))}
       </ol>
       <p className="mt-8 leading-7">{project.interested}</p>
+      {project.links && project.links.length > 0 ? (
+        <>
+          <h2 className="mt-12 font-heading text-2xl text-navy">Event pages and links</h2>
+          <ul className="mt-4 list-disc space-y-3 pl-5 leading-7">
+            {project.links.map((link) => (
+              <li key={link.href}>
+                {link.href.startsWith("http") ? (
+                  <a href={link.href} target="_blank" rel="noopener noreferrer" className="text-navy hover:underline">
+                    {link.title} ↗
+                  </a>
+                ) : (
+                  <Link href={link.href} className="text-navy hover:underline">
+                    {link.title}
+                  </Link>
+                )}
+              </li>
+            ))}
+          </ul>
+        </>
+      ) : null}
       {project.documents && project.documents.length > 0 ? (
         <>
           <h2 className="mt-12 font-heading text-2xl text-navy">Documents</h2>

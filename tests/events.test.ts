@@ -24,7 +24,11 @@ test("calendar splits events into upcoming and past", () => {
   assert.equal(upcoming[0]?.id, "runway-fbu-demo-day");
 });
 
-const approvedExternal = new Set(["https://www.norwegianspacecluster.no/look"]);
+const approvedExternal = new Set([
+  "https://www.norwegianspacecluster.no/look",
+  "https://luma.com/egmhxfat",
+  "https://luma.com/cxm6x3jn",
+]);
 
 test("only approved public external links are published on the calendar", () => {
   for (const event of events) {
@@ -33,4 +37,17 @@ test("only approved public external links are published on the calendar", () => 
     if (externalHref) assert.ok(approvedExternal.has(externalHref), `${event.id} external link is not approved`);
   }
   assert.ok(!JSON.stringify(events).includes("vercel.app"));
+});
+
+test("Nordic Robotics Hackathons in Stockholm and Odense are on the calendar with Luma links", () => {
+  const { upcoming } = splitEvents(now);
+  const stockholm = upcoming.find((event) => event.id === "nordic-robotics-hackathon-stockholm");
+  assert.ok(stockholm);
+  assert.equal(stockholm.externalHref, "https://luma.com/egmhxfat");
+  assert.equal(stockholm.href, "/projects/nordic-robotics-hackathon");
+
+  const odense = upcoming.find((event) => event.id === "nordic-robotics-hackathon-odense");
+  assert.ok(odense);
+  assert.equal(odense.externalHref, "https://luma.com/cxm6x3jn");
+  assert.equal(odense.href, "/projects/nordic-robotics-hackathon");
 });

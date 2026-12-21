@@ -8,6 +8,7 @@ export type Project = {
   timeline: { when: string; what: string }[];
   interested: string;
   note: string;
+  links?: { title: string; href: string }[];
   documents?: { title: string; href: string }[];
 };
 
@@ -15,39 +16,54 @@ export const projects: Project[] = [
 
   {
     slug: "nordic-robotics-hackathon",
-    title: "Nordic Robotics Hackathon",
+    title: "Nordic Robotics Hackathons",
     status: "In preparation",
     summary:
-      "A planned 48-hour hackathon that brings developers, students, startups and established robotics companies from Denmark, Norway, Finland and Sweden together around concrete tasks in robot manipulation, navigation and learning.",
+      "Cross-border 36-hour Robotics x AI hackathons in Stockholm (MagasinX) and Odense (Odense Robotics), bringing engineers, researchers, students and robotics companies from across the Nordics and Europe together to build working prototypes on real robot hardware.",
     paragraphs: [
-      "The event is intended as a shared meeting point for the Nordic robotics communities, so that work on the challenges yields technical results, new relationships across the four countries, and a basis for further cross-border collaboration.",
-      "It is planned as a Friday-to-Sunday event, with an opening on Friday afternoon and demonstrations and prizes on Sunday. Participants would work in teams of three to five, with a total of around 60 to 120 people and a spread between the Nordic countries to be agreed by the organisers. The programme is expected to include three or four challenges set by companies or public organisations, in areas such as pick-and-place, robot assistance in health and care, mobile robotics, and simulation or data collection for training. Robot arms, mobile platforms and possibly humanoids would be loaned from partners and labs, supplemented by simulation environments so that all teams can work in parallel. A jury drawn from the organisers and the challenge owners would assess technical quality, usefulness and the demonstration.",
-      "Robotics Norway is preparing the event as host in Norway, together with other Nordic robotics organisations. Partners, date and format remain to be confirmed. After the first event, the organisers intend to review the results and consider rotating the host role among the Nordic countries.",
+      "Robotics Norway is partnering with HackLab Robotics, MagasinX, KTH Robotics Society and Odense Robotics to build a cross-border series of hands-on robotics and physical AI hackathons across the Nordic countries.",
+      "Robotics x AI Hackathon Stockholm is organised by HackLab and MagasinX, with Robotics Norway and KTH Robotics Society as partners, at MagasinX (Tullvaktsvägen 9, Stockholm) — a 15,000 m² hub for hardware and physical AI where teams can test on real robots rather than only in simulation. Challenges come from partner companies across areas such as humanoids and manipulation, logistics, energy, maritime and health. The Luma page currently lists Saturday 6 – Sunday 7 March 2027 as provisional dates while the co-organisers confirm the final schedule.",
+      "Robotics x AI Hackathon Odense is organised by HackLab and Odense Robotics, with Robotics Norway as partner, in Odense, Denmark. It kicks off a full week of robotics in Odense, where participants can also stay for the robotics fair, startup event and conference that follow. Challenges come from partner companies in areas such as industrial automation, collaborative robots, drones, health and logistics. The Luma page currently lists Saturday 8 – Sunday 9 May 2027 as provisional dates while the co-organisers confirm the final details.",
+      "Both events are free, application-based 36-hour weekend hackathons (Saturday 09:00 through Sunday evening pitches and awards). Every application is reviewed and accepted participants are confirmed by email.",
     ],
     elements: [
-      "A 48-hour hackathon, Friday to Sunday, with opening on Friday afternoon and demonstrations and prizes on Sunday.",
-      "Teams of three to five, with participants from Denmark, Norway, Finland and Sweden.",
-      "Three or four challenges set by companies or public organisations, in areas such as pick-and-place, robot assistance in health and care, mobile robotics, and simulation or data collection for training.",
-      "Robot arms, mobile platforms and possibly humanoids loaned from partners and labs, supplemented by simulation environments.",
-      "A jury drawn from the organisers and the challenge owners.",
+      "Robotics x AI Hackathon Stockholm at MagasinX (Tullvaktsvägen 9, Stockholm): organised by HackLab x MagasinX, with Robotics Norway and KTH Robotics Society as partners.",
+      "Robotics x AI Hackathon Odense in Odense, Denmark: organised by HackLab x Odense Robotics, with Robotics Norway as partner, ahead of a full week of robotics events in Odense.",
+      "36-hour hands-on format (Saturday morning registration and team matchmaking, overnight building, Sunday afternoon submission deadline, judging, finalist pitches and awards).",
+      "Real robot hardware and industry challenges provided by partner companies, with prizes including cash, hardware and credits (details to be announced).",
+      "Application-based participation, open to engineers, researchers and students from across the Nordics and Europe.",
     ],
     timeline: [
       {
-        when: "2026–2027",
-        what: "Planning, including confirmation of date, format and co-organisers.",
+        when: "6–7 March 2027 (provisional)",
+        what: "Robotics x AI Hackathon Stockholm at MagasinX, Stockholm (dates to be confirmed by co-organisers).",
       },
       {
-        when: "Date not yet set",
-        what: "Nordic Robotics Hackathon, hosted in Norway.",
+        when: "8–9 May 2027 (provisional)",
+        what: "Robotics x AI Hackathon Odense, kicking off robotics week in Odense (dates to be confirmed by co-organisers).",
       },
       {
-        when: "After the event",
-        what: "Shared recap, publication of results, and a decision on rotating the host role among the Nordic countries.",
+        when: "After the events",
+        what: "Shared recap across the Nordic partners and continued cross-border collaboration between Norway, Sweden, Denmark and Finland.",
       },
     ],
     interested:
-      "The hackathon is for developers, students, startups and established robotics companies in the Nordic countries, and for companies and public organisations that want to set a challenge or contribute hardware.",
-    note: "Compiled 3 December 2026 from the project draft. Date, format and budget remain to be confirmed with the co-organisers. This is not a formal signed project document.",
+      "Open to engineers, researchers and students who want to build on real robots, as well as robotics companies, challenge partners and sponsors across the Nordic countries.",
+    links: [
+      {
+        title: "Robotics x AI Hackathon Stockholm (MagasinX) — Event page on Luma",
+        href: "https://luma.com/egmhxfat",
+      },
+      {
+        title: "Robotics x AI Hackathon Odense (Odense Robotics) — Event page on Luma",
+        href: "https://luma.com/cxm6x3jn",
+      },
+      {
+        title: "See both hackathons on the Events calendar",
+        href: "/events",
+      },
+    ],
+    note: "Updated 21 December 2026 from the Stockholm (MagasinX) and Odense Luma event pages and public hackathon invitation. Dates, challenge tracks and final programme details are provisional until confirmed by the co-organisers.",
   },
 
   {
