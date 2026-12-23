@@ -1446,6 +1446,31 @@
       "membership_status": "joined_by_email",
       "notes": "Courtney Marles (Autonomous Retail Norway AS) replied to the Robotics Norway Christmas letter on 22 Dec 2026 saying they have just opened the only Scandinavian showroom and sales office for Fairino cobots at their premises in Sigdal (www.inluxrobotics.no) and asked whether they should also join as a member on behalf of Inlux Robotics; they will also use Fairino cobots in their ARN product. Lars-Fredrik Forberg asked on 23 Dec 2026 to add Inlux Robotics as a member. Autonomous Retail Norway AS (org.nr. 937 723 113) is registered at Sigdalsveien 2538, 3350 Prestfoss, Sigdal (note: INLUX ESTATE AS and INLUX GROUP AS in Brønnøysundregistrene are unrelated companies in Enebakk). Not a member before, and not on the invited or declined lists in the repo. Personal contact email (courtney@autonomousretailnorway.no) is withheld from the public page; public contact links to https://inluxrobotics.no/pages/contact. Logo is the official Inlux Robotics wordmark from the header of inluxrobotics.no (InluxRobotics_FINAL_Orange_White.png, PNG 800x246); the white wordmark text designed for the dark site header was recoloured to dark charcoal (#1a1a1a) while keeping the orange mark unchanged so it shows crisply on the light member cards. Map pin at Prestfoss, Sigdal.",
       "company_name": "Inlux Robotics"
+    },
+    {
+      "website": "https://www.oivi.co",
+      "website_certainty": "verified",
+      "linkedin_url": "https://www.linkedin.com/in/simenkufaas/",
+      "membership_kind": "individual",
+      "affiliation": "Head of Growth, Oivi AS",
+      "short_description": "Head of Growth at Oivi AS, an Oslo-based medtech company developing automated AI-powered retinal cameras for early diabetic eye screening in primary care. Works on growth and go-to-market for deep-tech startups.",
+      "description_source": "Self-reported in Luma registration for Robotics Norway's 'Humanoids at work' event on 5 Nov 2026 ('Oivi AS - Head of Growth', LinkedIn /in/simenkufaas, email simen@oivi.co), Oivi's website (https://www.oivi.co, checked 23 Dec 2026), and his Medium profile (https://medium.com/@simen.kufaas, 'At The Deep End: A repository for the informed deep technology marketer'). Unverified third-party bio details are omitted.",
+      "description_certainty": "verified",
+      "contact_person": "Simen Kufaas",
+      "contact_email": "simen@oivi.co",
+      "contact_certainty": "verified",
+      "public_contact_email": null,
+      "public_contact_url": null,
+      "additional_contacts": [],
+      "logo_url": null,
+      "logo_certainty": "unknown",
+      "on_inception_list": false,
+      "on_calendar_guest_list": false,
+      "rsvp": null,
+      "introduced_at_meeting": false,
+      "membership_status": "joined_by_email",
+      "notes": "Added as an individual member on Lars-Fredrik Forberg's instruction on 23 Dec 2026 ('Legg til https://www.linkedin.com/in/simenkufaas/ som medlem'). Head of Growth at Oivi AS (Oslo); work email simen@oivi.co confirmed from his Luma registration for 'Humanoids at work' on 5 Nov 2026 and withheld from the public directory. Individual member only; Oivi AS is not added as a company member. No map pin, following the existing individual-member pattern.",
+      "company_name": "Simen Kufaas"
     }
   ],
   "declined_according_to_invitation": [

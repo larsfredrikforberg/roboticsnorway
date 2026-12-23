@@ -52,6 +52,7 @@ test("public members are the founding organisations that were present", () => {
     "Ruter AS",
     "Saro Robotics",
     "Sigrid Schaanning",
+    "Simen Kufaas",
     "Sonair",
     "Startuplab",
     "Takt Logistikk",
@@ -258,6 +259,7 @@ test("public organisation cards expose only generic company contacts, never a pe
     "charlotte@wheel.me",
     "ingulf@humanoidnorge.no",
     "cla@kpb.no",
+    "simen@oivi.co",
   ].map((email) => email.toLowerCase());
 
   for (const member of publicMembers()) {
@@ -350,4 +352,20 @@ test("Charlotte Heggem is published as an individual member without contact deta
   const published = JSON.stringify(publicMembers());
   assert.equal(published.includes("charlotte@wheel.me"), false);
   assert.equal(/415\s?75\s?531/.test(published), false);
+});
+
+test("Simen Kufaas is published as an individual member without contact details", () => {
+  const byName = Object.fromEntries(publicMembers().map((member) => [member.companyName, member]));
+  const simen = byName["Simen Kufaas"];
+  assert.ok(simen);
+  assert.equal(simen.membershipType, "individual");
+  assert.equal(simen.affiliation, "Head of Growth, Oivi AS");
+  assert.equal(simen.slug, "simen-kufaas");
+  assert.equal(simen.contactEmail, null);
+  assert.equal(simen.contactPerson, null);
+  assert.equal(simen.website, "https://www.oivi.co");
+  assert.equal(simen.linkedinUrl, "https://www.linkedin.com/in/simenkufaas/");
+  assert.match(simen.description, /Oivi AS/);
+  const published = JSON.stringify(publicMembers());
+  assert.equal(published.includes("simen@oivi.co"), false);
 });
