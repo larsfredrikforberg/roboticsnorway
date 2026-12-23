@@ -22,6 +22,7 @@ test("public members are the founding organisations that were present", () => {
     "Hive Autonomy",
     "Humanoid Norge AS",
     "Humanoid.guide",
+    "Inlux Robotics",
     "InMind AS",
     "Jing Lin",
     "Jona Engineering AS",

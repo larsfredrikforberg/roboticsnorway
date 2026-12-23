@@ -164,4 +164,12 @@ export const memberLocations: MemberLocation[] = [
     certainty: "high",
     note: "Business address at Toppåsjordet 3, 1352 Kolsås (Bærum).",
   },
+  {
+    companyName: "Inlux Robotics",
+    city: "Sigdal",
+    lat: 60.043,
+    lng: 9.635,
+    certainty: "high",
+    note: "Scandinavian showroom and sales office for Fairino cobots at Autonomous Retail Norway's premises in Prestfoss, Sigdal (Sigdalsveien 2538, 3350 Prestfoss).",
+  },
 ];
