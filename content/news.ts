@@ -81,6 +81,205 @@ const photoCredit = "Photos: Jonas Kloster";
 
 export const articles: NewsArticle[] = [
   {
+    slug: "robotics-norway-2026-year-in-review",
+    title: "Thank you for 2026 — and looking ahead to 2027",
+    date: "2026-12-23",
+    order: 1,
+    tags: ["Network", "Events"],
+    place: "Norway",
+    hero: {
+      src: "/news/2026-year-in-review-collage.png",
+      alt: "Collage of eight photographs from Robotics Norway's autumn 2026 events, including the founding meeting and Humanoids at work at Startuplab, Slush in Helsinki, Veien til fysisk KI in Bergen, Runway FBU Demo Day at Fornebu and the LOOK 2026 final.",
+      width: 1200,
+      height: 1500,
+      caption:
+        "Moments from Robotics Norway's first autumn: Startuplab, Slush in Helsinki, Bergen, Fornebu and LOOK.",
+    },
+    photoCredit:
+      "Photos: Jonas Kloster, Lars-Fredrik Forberg / Robotics Norway, Norwegian Robotics Cluster, Benjamin Mortensen / Runway FBU and LOOK / Norwegian Space Cluster",
+    excerpt:
+      "From our founding meeting on 5 November to 55 members before Christmas: a short look back at Robotics Norway's first autumn, the key events ahead in 2027, and a warm thank you to everyone who helped build the network.",
+    blocks: [
+      {
+        type: "paragraph",
+        runs: [
+          {
+            text: "When Robotics Norway was founded at Startuplab in Oslo on 5 November 2026, we started as a small group wanting a stronger, more connected robotics community in Norway. Seven weeks later, the network has grown to ",
+          },
+          { text: "55 members", href: "/members" },
+          {
+            text: " — 47 companies and organisations, and 8 individual members — spanning startups, industrial suppliers, research environments, test arenas and investors across the country and the wider Nordics.",
+          },
+        ],
+      },
+      {
+        type: "paragraph",
+        runs: [
+          {
+            text: "In that short autumn, we adopted our charter, formed a steering group, launched roboticsnorway.org with a member directory, map, news feed and ",
+          },
+          { text: "events calendar", href: "/events" },
+          {
+            text: ", and kicked off three collaborative projects. Here is a brief summary of 2026 and the key events coming up in 2027.",
+          },
+        ],
+      },
+      heading("Highlights from 2026"),
+      {
+        type: "paragraph",
+        runs: [
+          { text: "Founding meeting and Humanoids at work (5 November, Startuplab, Oslo): ", },
+          { text: "Robotics Norway was formally founded", href: "/news/robotics-norway-is-founded" },
+          {
+            text: " alongside ",
+          },
+          { text: "Humanoids at work", href: "/news/humanoids-at-work" },
+          {
+            text: ", bringing founders, researchers and industry together to discuss real-world humanoid deployments. The steering group held its ",
+          },
+          { text: "first working meeting on 12 November", href: "/news/steering-group-meeting-12-november-2026" },
+          { text: "." },
+        ],
+      },
+      {
+        type: "paragraph",
+        runs: [
+          { text: "Slush in Helsinki (18–19 November): " },
+          {
+            text: "Norwegian robotics took the stage at the ",
+          },
+          { text: "Look to Norway side event", href: "/news/norway-on-stage-at-slush" },
+          { text: ", followed by the " },
+          { text: "Industrial Renaissance Summit", href: "/news/industrial-renaissance-summit-slush" },
+          { text: " and " },
+          { text: "Humanoid's keynote", href: "/news/humanoid-full-stack-playbook" },
+          { text: " on building full-stack robotics." },
+        ],
+      },
+      {
+        type: "paragraph",
+        runs: [
+          { text: "Veien til fysisk KI (1 December, Bergen) and Runway FBU Demo Day (3 December, Fornebu): " },
+          {
+            text: "December opened with a full breakfast meeting on ",
+          },
+          { text: "moving from visions to practical physical AI solutions in Bergen", href: "/news/veien-til-fysisk-ki" },
+          {
+            text: ", followed two days later by ",
+          },
+          { text: "Demo Day at Runway FBU's Industrial AI & Robotics Lab", href: "/news/runway-fbu-lab-demo-day" },
+          {
+            text: ", where 15 companies from the first cohort pitched at Aker Tech House.",
+          },
+        ],
+      },
+      {
+        type: "paragraph",
+        runs: [
+          { text: "Three joint projects launched: " },
+          { text: "A door to the Bay Area", href: "/projects/door-to-the-bay-area" },
+          {
+            text: " submitted an Innovation Norway business network application with eight companies from the network; ",
+          },
+          { text: "Norway China Robotics Import", href: "/projects/rise-of-the-dragon" },
+          {
+            text: " began building shared competence on sourcing, compliance, safety and service; and ",
+          },
+          { text: "Nordic Robotics Hackathons", href: "/projects/nordic-robotics-hackathon" },
+          {
+            text: " took shape with partners in Sweden and Denmark. Earlier in the year, the ",
+          },
+          { text: "LOOK 2026 lunar robot final", href: "/news/look-2027" },
+          {
+            text: " in Kongsberg on 9 June set the stage for an even bigger 2027 edition.",
+          },
+        ],
+      },
+      heading("Key events to look forward to in 2027"),
+      {
+        type: "paragraph",
+        runs: [
+          { text: "Before 13 January — Norway China Robotics Import: " },
+          {
+            text: "Companies interested in sourcing from or working with China can register their needs with Innovation Norway's market desk for Asia before 13 January 2027. See ",
+          },
+          { text: "the project page", href: "/projects/rise-of-the-dragon" },
+          { text: " for details." },
+        ],
+      },
+      {
+        type: "paragraph",
+        runs: [
+          { text: "19 January — Intelligent Autonomous Vehicles Workshop (Lillestrøm): " },
+          {
+            text: "Member company Arrow hosts a free full-day workshop on autonomous vehicle electronics at Scandic Lillestrøm, with two tracks and around 25 technology suppliers. ",
+          },
+          { text: "Read more and register", href: "/news/arrow-intelligent-autonomous-vehicles-workshop" },
+          { text: "." },
+        ],
+      },
+      {
+        type: "paragraph",
+        runs: [
+          { text: "January — Study visits to Grimstad and Odense: " },
+          {
+            text: "The network plans early-year study visits to Grimstad and to Odense, Denmark, strengthening ties with ",
+          },
+          { text: "Odense Robotics", href: "/news/odense-robotics-gateway" },
+          { text: "." },
+        ],
+      },
+      {
+        type: "paragraph",
+        runs: [
+          { text: "January–May — A door to the Bay Area (US): " },
+          {
+            text: "Activities include an event at Stanford Robotics Center (January–February), a study trip to San Francisco in April, and the Norwegian Robotics Cluster study trip to Boston and San Francisco on 23–28 May. Follow updates on ",
+          },
+          { text: "the Bay Area project page", href: "/projects/door-to-the-bay-area" },
+          { text: "." },
+        ],
+      },
+      {
+        type: "paragraph",
+        runs: [
+          { text: "6–7 March and 8–9 May — Nordic Robotics x AI Hackathons (Stockholm & Odense): " },
+          {
+            text: "Two 36-hour Nordic hackathons are scheduled for spring 2027: first at ",
+          },
+          { text: "MagasinX in Stockholm on 6–7 March", href: "https://luma.com/egmhxfat" },
+          { text: " (with MagasinX, HackLab Robotics and KTH Robotics Society), followed by " },
+          { text: "Odense on 8–9 May", href: "https://luma.com/cxm6x3jn" },
+          { text: ". Read more on the " },
+          { text: "hackathons project page", href: "/projects/nordic-robotics-hackathon" },
+          { text: "." },
+        ],
+      },
+      {
+        type: "paragraph",
+        runs: [
+          { text: "2–3 June — International Drone Show (Odense) & 22 June — LOOK 2027 final (Stavanger): " },
+          {
+            text: "Summer brings the International Drone Show in Odense and Norway's lunar robot competition ",
+          },
+          { text: "LOOK 2027", href: "/news/look-2027" },
+          {
+            text: " at Innovasjonsparken in Stavanger, where participation is free and team registration is open until 1 April 2027. Looking further ahead, Necia is also planning an international robotics expo tentatively set for autumn 2027. All upcoming dates are kept up to date on ",
+          },
+          { text: "our events page", href: "/events" },
+          { text: "." },
+        ],
+      },
+      heading("Thank you to everyone"),
+      paragraph(
+        "A huge thank you to all 55 members, our steering group, and every partner, host, speaker, writer and supporter who gave their time and energy to get Robotics Norway off the ground this autumn. Whether you joined at the founding meeting, contributed a story, opened your doors for an event, or signed up to one of our first projects, you helped turn an idea into an active national network in just a few weeks.",
+      ),
+      paragraph(
+        "We wish you all a very Merry Christmas and a Happy New Year — and we look forward to building even more together in 2027!",
+      ),
+    ],
+  },
+  {
     slug: "startuplab-half-of-investments-hardware",
     title: "Hardware boom: half of Startuplab's 2026 investments go to physical products",
     date: "2026-12-18",
